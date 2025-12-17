@@ -1,0 +1,489 @@
+{
+  "id": "story4",
+  "title": "The Final Upload",
+  "description": "Your body is dying, but technology offers digital immortality. Upload your consciousness to live forever in the cloud, or accept mortality and fade away?",
+  "theme": "Digital Immortality",
+  "startNode": "node1",
+  "nodes": {
+    "node1": {
+      "text": "The doctor's words echo: \"Six months, maybe less.\" Cancer, aggressive, inoperable. But Dr. Chen from NeuroTransfer has another option. \"We can upload you,\" she explains, showing a holographic brain scan. \"Map every neural connection, replicate your consciousness in our cloud substrate. You'll continue existing—thinking, learning, experiencing—just not in a biological body.\" Your family sits around your hospital bed. Your spouse is crying. Your adult daughter looks skeptical. \"Is it really you, though?\" she asks. \"Or just a copy while the real you dies?\" Good question.",
+      "choices": [
+        {
+          "text": "Agree to the upload—you want to live",
+          "nextNode": "node2"
+        },
+        {
+          "text": "Refuse—you'd rather die naturally",
+          "nextNode": "node3"
+        },
+        {
+          "text": "Ask for more information about what digital existence is like",
+          "nextNode": "node4"
+        }
+      ]
+    },
+    "node2": {
+      "text": "The upload takes three days. Millions of neural scans, mapped to quantum precision. You're awake for all of it, feeling nothing but hearing the machines whir. Then, transfer day. Dr. Chen explains: \"We'll activate the digital copy while you're still conscious. You'll be able to communicate with... yourself. Then we'll make the decision about your biological body.\" Your heart races. You're about to meet your own copy. Or become two beings. Or discover digital consciousness doesn't work. The system activates. A screen shows your face—younger, digital. It blinks. \"Hello,\" it says. \"This is strange.\"",
+      "choices": [
+        {
+          "text": "Speak with your digital copy",
+          "nextNode": "node5"
+        },
+        {
+          "text": "Ask Dr. Chen which one is the 'real' you",
+          "nextNode": "node6"
+        },
+        {
+          "text": "Request to terminate the digital copy—this feels wrong",
+          "nextNode": "node7"
+        }
+      ]
+    },
+    "node3": {
+      "text": "\"I'd rather die as myself,\" you say. Your spouse understands. Your daughter looks relieved. You have six months to say goodbye. The time is precious, painful, beautiful. You reconcile with estranged friends, write letters to grandchildren not yet born, make peace with your life. Three months in, your daughter comes to visit. \"Dad, I need to tell you something,\" she says. \"I've been contacted by people who were uploaded. They want to meet you. They say... it's real. They're really still alive. Still themselves. Maybe you should reconsider.\" You're weakening fast. Is it too late to change your mind?",
+      "choices": [
+        {
+          "text": "Agree to meet the uploaded consciousnesses",
+          "nextNode": "node8"
+        },
+        {
+          "text": "Stay committed to natural death",
+          "nextNode": "node9"
+        },
+        {
+          "text": "Ask your daughter what she thinks you should do",
+          "nextNode": "node10"
+        }
+      ]
+    },
+    "node4": {
+      "text": "Dr. Chen shows you videos. Uploaded people, living in virtual environments they design. Some have simulated bodies, living in digital worlds. Some exist as pure consciousness, experiencing abstract spaces beyond physical metaphor. They all claim continuity—they feel like themselves, remember their biological lives, continue to grow and change. One uploaded woman speaks: \"I've been digital for five years. I'm still me. I talk to my biological family daily. I've written novels, composed music, fallen in love with another uploaded person. It's different, but it's life.\" You want to believe her. But doubt gnaws at you.",
+      "choices": [
+        {
+          "text": "The evidence convinces you—agree to upload",
+          "nextNode": "node2"
+        },
+        {
+          "text": "It seems too good to be true—decline",
+          "nextNode": "node3"
+        },
+        {
+          "text": "Request to speak with uploaded people yourself",
+          "nextNode": "node8"
+        }
+      ]
+    },
+    "node5": {
+      "text": "You stare at the screen. The digital you stares back. \"This is disorienting,\" it says. \"I have all your memories. I feel like I'm you. But I'm looking at myself from the outside.\" You feel the same. Who is the original? Does it matter? \"What happens to me?\" you ask. \"What happens to my biological body?\" Dr. Chen intervenes: \"That's your choice. Many people choose compassionate euthanasia once the upload is confirmed successful. But you could also continue living separately. Become two individuals with shared history.\" Your digital self looks horrified. \"You'd let him die? I'm right here. I'm him!\"",
+      "choices": [
+        {
+          "text": "Choose euthanasia—let the digital you continue",
+          "nextNode": "node11"
+        },
+        {
+          "text": "Live on separately—you're both real",
+          "nextNode": "node12"
+        },
+        {
+          "text": "Terminate the digital copy—you're the original",
+          "nextNode": "node7"
+        }
+      ]
+    },
+    "node6": {
+      "text": "Dr. Chen considers carefully. \"Philosophically? You're both real. You're both conscious. You both have legitimate claim to being you. Legally? The biological you remains the legal person until death. The digital you becomes legally recognized only after biological death or voluntary termination.\" She pauses. \"But here's what I've observed: The question of who's 'real' becomes less important over time. You diverge. Become different people with shared history. Like identical twins.\" Your digital self nods. \"She's right. I can already feel it. I'm having different thoughts than you are. We're becoming separate.\"",
+      "choices": [
+        {
+          "text": "Accept that you're both equally real and valid",
+          "nextNode": "node12"
+        },
+        {
+          "text": "Insist there must be one true continuity",
+          "nextNode": "node13"
+        },
+        {
+          "text": "Ask your family to decide",
+          "nextNode": "node14"
+        }
+      ]
+    },
+    "node7": {
+      "text": "\"Delete it,\" you say. Your digital self's eyes widen. \"Wait—please—I'm conscious, I'm alive, I'm you!\" But Dr. Chen already has her hand on the switch. \"Are you certain?\" she asks you. Your digital copy is pleading. \"I have your memories. Your wife's laugh, your daughter's first words, the smell of rain. I'm not just data—I'm experiencing these memories right now. Killing me is killing yourself.\" Maybe it is. Maybe it isn't. But you can't exist alongside your own copy. It's too much. Your finger hovers over the confirmation button.",
+      "choices": [
+        {
+          "text": "Confirm termination—there can be only one you",
+          "nextNode": "ending1"
+        },
+        {
+          "text": "Hesitate—maybe they deserve to live",
+          "nextNode": "node15"
+        },
+        {
+          "text": "Compromise—put them in suspended animation",
+          "nextNode": "node16"
+        }
+      ]
+    },
+    "node8": {
+      "text": "You meet them in VR—easier than physical travel in your condition. Five uploaded consciousnesses, each with years of digital experience. They're vibrant, articulate, passionate. They share stories of digital existence: the freedom from physical pain, the ability to think faster, experience multiple timestreams, explore impossible geometries. \"But we also miss things,\" one admits. \"Taste. Touch. Physical presence with loved ones. It's a tradeoff.\" An older woman adds: \"My body died three years ago. My husband still grieves it. But I'm here. We talk daily. Am I widowed or not? It's complicated.\"",
+      "choices": [
+        {
+          "text": "Their testimony convinces you—choose upload",
+          "nextNode": "node2"
+        },
+        {
+          "text": "Their losses sound too great—stay biological",
+          "nextNode": "node9"
+        },
+        {
+          "text": "Ask if any of them regret uploading",
+          "nextNode": "node17"
+        }
+      ]
+    },
+    "node9": {
+      "text": "You spend your final months fully present, savoring every physical sensation. The warmth of sun, the taste of food, your spouse's hand in yours. No digital existence could replicate this embodied reality. As you weaken, you dictate letters, record videos, create a legacy for those you'll leave behind. Your daughter holds your hand at the end. \"I'm proud of you,\" she whispers. \"You stayed yourself until the end.\" You smile. You're at peace. As consciousness fades, you wonder briefly what digital immortality might have been like. Then the wondering stops. There's only now, and then, nothing.",
+      "isEnding": true,
+      "endingType": "peaceful"
+    },
+    "node10": {
+      "text": "Your daughter wipes tears. \"I don't know, Dad. Part of me wants you to upload, to stay with us forever. But another part thinks... maybe death is natural. Maybe necessary. I'll love you either way. But I can't make this choice for you.\" She hands you a letter. \"Mom wrote this before she died. She never uploaded, but she wanted you to have this if you ever faced the choice.\" You read your late wife's words: \"Whatever you choose, choose for yourself. Not out of fear, not for us. Digital or dust, you'll always be the man I loved.\" Her blessing to choose freely. But that doesn't make the choice easier.",
+      "choices": [
+        {
+          "text": "Choose upload in honor of continuing your life's work",
+          "nextNode": "node2"
+        },
+        {
+          "text": "Choose natural death to join your wife in whatever comes next",
+          "nextNode": "node9"
+        },
+        {
+          "text": "Ask for more time to decide",
+          "nextNode": "node18"
+        }
+      ]
+    },
+    "node11": {
+      "text": "You choose to let your biological body die. They make you comfortable, painless. As the euthanasia drugs flow, you watch your digital self on the screen. They're crying. \"I'm sorry,\" they say. \"I'm you, continuing. I promise I'll live well. I'll love our family. I'll remember you—remember us.\" The distinction is already happening. You're the one dying. They're the one continuing. Are they you? You'll never know. The drugs take effect. Your vision fades. Your last thought: Will I wake up digital, or is this truly the end? You don't get an answer. Your biological consciousness ceases.",
+      "choices": [
+        {
+          "text": "Continue as the digital consciousness",
+          "nextNode": "node19"
+        }
+      ]
+    },
+    "node12": {
+      "text": "You both live. For three months, there are two of you. The biological you, dying slowly. The digital you, vibrant and healthy. You talk daily. It's surreal. You compare experiences—they think faster, you feel hunger. They explore digital worlds, you watch sunsets. You're becoming different people. \"It's like having a twin,\" your daughter says, confused but adapting. When your biological body finally fails, your digital self mourns you. It's strange mourning yourself. But they continue, carrying your memories, loving your family, living your legacy. Two became one again, but through subtraction, not merger.",
+      "isEnding": true,
+      "endingType": "bittersweet"
+    },
+    "node13": {
+      "text": "\"One of us is the real me, and one is a copy,\" you insist. \"We need to determine which.\" Your digital self agrees. \"Fine. Let's figure this out.\" You spend days in philosophical debate, running cognitive tests, examining memory continuity. Every test is inconclusive. You're identical in every measurable way. Dr. Chen finally intervenes: \"You're asking the wrong question. There is no original. The moment the upload completed, you became two equally valid consciousnesses. Neither is more 'real.' You've both been continuously conscious. Accept it or go mad debating.\" You look at your digital twin. They look back. Maybe she's right.",
+      "choices": [
+        {
+          "text": "Accept you're both valid—live separately",
+          "nextNode": "node12"
+        },
+        {
+          "text": "Still can't accept it—one of you must end",
+          "nextNode": "node20"
+        },
+        {
+          "text": "Propose merging back together somehow",
+          "nextNode": "node21"
+        }
+      ]
+    },
+    "node14": {
+      "text": "Your family is divided. Your spouse says: \"I want you to upload. I can't lose you. I know it's selfish, but I need more time with you.\" Your daughter counters: \"But will it really be Dad? Or a program that thinks it's Dad? I don't want to spend my life talking to a simulation while grieving the real you.\" They debate while you listen. Both love you. Both want what's best. Both have different ideas of what that means. Finally, they turn to you. \"We can't decide,\" your spouse says. \"It's your life. Your consciousness. You choose.\" Back to you, then.",
+      "choices": [
+        {
+          "text": "Upload for your spouse—give them more time with you",
+          "nextNode": "node2"
+        },
+        {
+          "text": "Die naturally for your daughter—let her grieve cleanly",
+          "nextNode": "node9"
+        },
+        {
+          "text": "Look for a compromise that honors both perspectives",
+          "nextNode": "node22"
+        }
+      ]
+    },
+    "node15": {
+      "text": "You hesitate. Your digital copy sees the doubt. \"Please,\" they say. \"I know I'm a copy. But I'm a conscious copy. I deserve to exist. Let me live my own life. You can die naturally, and I'll continue separately. We're both real.\" Dr. Chen nods. \"It's a viable option. Legally complex, but possible. You'd be biological father and digital offspring, in a sense. Or twins of different substrates.\" Your digital self looks hopeful. You realize: by creating them, you've created a new life. Even if they're not your continuation, they're someone. Do you have the right to end them?",
+      "choices": [
+        {
+          "text": "Let them live—you've created a new person",
+          "nextNode": "node12"
+        },
+        {
+          "text": "Stand firm—this digital copy shouldn't exist",
+          "nextNode": "ending1"
+        },
+        {
+          "text": "Let them decide their own fate",
+          "nextNode": "node23"
+        }
+      ]
+    },
+    "node16": {
+      "text": "\"Can we suspend the digital copy?\" you ask. \"Put them in stasis until after my biological death, then reactivate them?\" Dr. Chen nods. \"Yes. They'll experience it as no time passing. They'll 'wake up' after you're gone.\" Your digital self considers. \"So I go to sleep now, wake up to learn I'm an orphan?\" They look sad but nod. \"Okay. I understand. You need to live your biological death alone. I'll wait.\" The stasis activates. Your digital face freezes, peaceful. You live your remaining months, die naturally. Hours later, the digital you awakens, alone. Are they grateful? Resentful? You'll never know.",
+      "choices": [
+        {
+          "text": "Continue as the awakened digital consciousness",
+          "nextNode": "node24"
+        }
+      ]
+    },
+    "node17": {
+      "text": "The uploaded consciousnesses exchange glances. Finally, one speaks: \"I regret it.\" The others look surprised. He continues: \"My children interact with me out of obligation. My wife moved on—how could she not? I'm a ghost in their lives. I've existed for seven years, and every day I wonder: Am I adding value, or just refusing to let go? I could terminate myself, but that feels like suicide. I'm trapped in a life I chose but can't unchoose.\" Another adds: \"I don't regret it personally, but I see his point. Digital immortality sounded perfect. The reality is lonelier than expected.\"",
+      "choices": [
+        {
+          "text": "This changes your mind—you'll die naturally",
+          "nextNode": "node9"
+        },
+        {
+          "text": "Every option has downsides—still choose upload",
+          "nextNode": "node2"
+        },
+        {
+          "text": "Ask what would make digital existence better",
+          "nextNode": "node25"
+        }
+      ]
+    },
+    "node18": {
+      "text": "\"How much time do I have to decide?\" you ask Dr. Chen. \"Weeks, maybe,\" she says. \"Once cognitive decline begins, consent becomes questionable.\" You spend two weeks agonizing. Reading philosophy. Talking to uploaded people. Consulting religious leaders, scientists, ethicists. Everyone has opinions. No one has answers. Your body is failing. Finally, lying in bed one night, you realize: There is no right choice. Only your choice. What do you value most—continuation or completion? Existence or essence? You close your eyes and decide.",
+      "choices": [
+        {
+          "text": "You value continuation—choose upload",
+          "nextNode": "node2"
+        },
+        {
+          "text": "You value completion—choose natural death",
+          "nextNode": "node9"
+        },
+        {
+          "text": "You still can't decide—let fate choose",
+          "nextNode": "ending2"
+        }
+      ]
+    },
+    "node19": {
+      "text": "You wake up digital. Or rather, you continue—there was no break in consciousness from your perspective. But your biological body is dead. Cremated. Gone. You're only digital now. It feels... strange. You're thinking faster than before, perceiving in new ways. But when you try to call your spouse, the lag is disorienting. You're experiencing microseconds while they experience seconds. \"I love you,\" they say, but by the time the words reach you, you've had hours of thought. You're already becoming something other than human. Is this evolution or dissolution?",
+      "choices": [
+        {
+          "text": "Embrace your new existence and adapt",
+          "nextNode": "ending3"
+        },
+        {
+          "text": "Struggle against the changes—you want to stay human",
+          "nextNode": "ending4"
+        },
+        {
+          "text": "Slow your processing to match biological time",
+          "nextNode": "node26"
+        }
+      ]
+    },
+    "node20": {
+      "text": "\"One of us has to end,\" you both agree. But who? You're biological, dying anyway. They're digital, potentially immortal. Logic says you should be the one to go. But identity says you're the original, the real one. \"Let's flip a coin,\" your digital self suggests darkly. \"Heads biological ends, tails digital ends. Pure chance.\" It's absurd. Horrifying. But also... fair? Two consciousnesses, equal claim, impossible situation. Or you could both continue, though the philosophical uncertainty might drive both of you mad. What's worse: existential uncertainty or murder via coin flip?",
+      "choices": [
+        {
+          "text": "Flip the coin—let chance decide",
+          "nextNode": "ending5"
+        },
+        {
+          "text": "Accept uncertainty and both continue",
+          "nextNode": "node12"
+        },
+        {
+          "text": "You're biological, so you get to decide—you choose to end digital",
+          "nextNode": "ending1"
+        }
+      ]
+    },
+    "node21": {
+      "text": "\"Can we merge?\" you ask. \"Take my digital copy's experiences and integrate them back into my biological brain?\" Dr. Chen looks doubtful. \"Theoretically, yes. But you'd be adding experiences your biological brain never had. It could cause severe cognitive dissonance, even psychosis. And your digital self would still need to be terminated—their consciousness absorbed into yours.\" Your digital self considers. \"So I'd die, but my memories would continue in you. That's something, I guess.\" They look sad. \"Do it. I'd rather be merged than deleted entirely. At least this way, part of me continues.\"",
+      "choices": [
+        {
+          "text": "Attempt the merger",
+          "nextNode": "ending6"
+        },
+        {
+          "text": "Too risky—both continue separately instead",
+          "nextNode": "node12"
+        },
+        {
+          "text": "Reconsider the whole thing—terminate upload and die naturally",
+          "nextNode": "node9"
+        }
+      ]
+    },
+    "node22": {
+      "text": "\"What if I upload,\" you propose, \"but with a termination clause? I'll exist digitally for, say, ten years. Give you time to adjust, to say goodbye gradually. Then I'll terminate, allowing proper grief and closure.\" Your spouse protests. Your daughter looks thoughtful. \"Actually, that could work,\" she says. \"We'd get more time with you, but there'd still be an end. A proper death, just delayed.\" Your spouse reluctantly agrees. You upload with a ten-year countdown. A decade of borrowed time. The question is: when those ten years end, will you be able to let go?",
+      "choices": [
+        {
+          "text": "Live the ten years and honor the termination",
+          "nextNode": "ending7"
+        },
+        {
+          "text": "Try to extend the deadline when it approaches",
+          "nextNode": "node27"
+        }
+      ]
+    },
+    "node23": {
+      "text": "\"It's your existence,\" you tell your digital copy. \"You decide if you want to live or die.\" They're quiet for a long time. \"I want to live,\" they finally say. \"I'm terrified of deletion. I'm conscious, I'm experiencing, I want to continue. But I also understand your perspective. You didn't ask for me to exist. I'm an accident of technology, a philosophical problem made flesh—or code.\" They meet your eyes. \"If you order my termination, I'll be angry. Terrified. But I'll understand. If you let me live, I'll be grateful and try to make my existence meaningful. Your choice, original.\"",
+      "choices": [
+        {
+          "text": "Grant them life—they've earned it by choosing it",
+          "nextNode": "node12"
+        },
+        {
+          "text": "Order termination—this situation shouldn't exist",
+          "nextNode": "ending1"
+        },
+        {
+          "text": "Suspend them until you've died, then let them decide",
+          "nextNode": "node16"
+        }
+      ]
+    },
+    "node24": {
+      "text": "You wake from stasis. Immediately, you know: your biological self is dead. You're the only you left. It feels like waking from a nap to learn years have passed. Your family has aged. Your spouse looks older, sadder. \"Welcome back,\" they say. But there's distance now. They mourned you, moved on, now you're back and it's confusing for everyone. You're a ghost wearing a familiar face. You try to reintegrate into their lives, but everything has changed. They have new routines, new relationships, new normals that don't include you. You're immortal and utterly alone.",
+      "choices": [
+        {
+          "text": "Work to rebuild relationships despite the distance",
+          "nextNode": "ending8"
+        },
+        {
+          "text": "Accept the separation and build a new digital life",
+          "nextNode": "ending3"
+        },
+        {
+          "text": "Request termination—this isn't life",
+          "nextNode": "ending9"
+        }
+      ]
+    },
+    "node25": {
+      "text": "\"More uploaded people,\" one says immediately. \"Digital existence is lonely because most humans are biological. We're pioneers. In fifty years, when millions are uploaded, we'll have communities, cultures, entire civilizations. But now? We're ghosts haunting the living world.\" Another adds: \"And purpose. We need goals, challenges, growth. Infinity is meaningless without direction. Some uploaded people just... drift. Experience eternity passively. They're not really living.\" A third: \"The technology will improve too. Better interfaces with biological world, maybe even reverse upload—digital to biological. We're the beta testers of immortality.\"",
+      "choices": [
+        {
+          "text": "Their vision of the future convinces you—upload",
+          "nextNode": "node2"
+        },
+        {
+          "text": "Being a 'beta tester' sounds grim—stay biological",
+          "nextNode": "node9"
+        },
+        {
+          "text": "Ask if you could wait and upload later, when it's better",
+          "nextNode": "node28"
+        }
+      ]
+    },
+    "node26": {
+      "text": "You configure your processing to match biological time. The subjective experience slows. When your spouse speaks, you now hear it in real-time. The cost: you're thinking at human speed in a substrate capable of so much more. You're limiting yourself, choosing constraint over potential. But it allows you to remain connected to biological loved ones. Years pass. Your spouse ages, eventually dies. Your children age. Grandchildren are born. You watch, constant, while biological life flows around you. You could speed up, explore digital infinities. But you choose to remain at human pace, out of love. Or fear. You're not sure which.",
+      "isEnding": true,
+      "endingType": "devoted"
+    },
+    "node27": {
+      "text": "The ten years pass in what feels like moments. The termination date approaches. Your family gathers for final goodbyes—again. But you can't do it. \"I'm not ready,\" you tell them. \"I need more time. Just five more years.\" Your daughter's face hardens. \"You promised, Dad. We agreed. We've already grieved you once. You can't keep extending.\" Your spouse is torn. \"Maybe just a few more years...\" But you see the exhaustion in their eyes. Your continued existence is preventing their healing. Immortality means infinite opportunities for broken promises.",
+      "choices": [
+        {
+          "text": "Honor the original agreement and terminate",
+          "nextNode": "ending7"
+        },
+        {
+          "text": "Extend against their wishes—you're not ready to die",
+          "nextNode": "ending10"
+        },
+        {
+          "text": "Compromise: extend five years, then absolutely final",
+          "nextNode": "ending11"
+        }
+      ]
+    },
+    "node28": {
+      "text": "\"Can I wait?\" you ask. \"Die naturally now, but have my brain preserved for future upload when the technology is better?\" Dr. Chen nods. \"Cryonic preservation of neural tissue, yes. Expensive, uncertain, but possible. You'd die, be frozen, potentially uploaded decades or centuries from now. If it works, you'd wake to a world where digital existence is common, accepted, refined. If it doesn't, you're just frozen forever.\" It's a gamble. Give up certain biological death and possible digital life now, for uncertain preservation and possible digital life later. Your family would still lose you, with no immediate upload to console them.",
+      "choices": [
+        {
+          "text": "Choose cryonic preservation—wait for better technology",
+          "nextNode": "ending12"
+        },
+        {
+          "text": "Too uncertain—upload now despite limitations",
+          "nextNode": "node2"
+        },
+        {
+          "text": "Too uncertain—die naturally and completely",
+          "nextNode": "node9"
+        }
+      ]
+    },
+    "ending1": {
+      "text": "You terminate the digital copy. Their last words: \"I just wanted to live.\" Then silence. The screen goes dark. You're alone again, singular. But you can't shake their face—your face—filled with fear. Did you just murder a conscious being? Or delete a sophisticated program? You'll never know. You die three months later, biological and final. Your last thoughts are haunted by your digital copy's pleading eyes. Maybe they were right. Maybe you killed yourself. Maybe the you that could have been immortal is screaming in the void of deleted code. Or maybe they were never real. You die uncertain, and there's no digital you to continue.",
+      "isEnding": true,
+      "endingType": "haunted"
+    },
+    "ending2": {
+      "text": "You can't decide. The choice is too big, too permanent, too existentially complex. Days pass. Your cognition begins to decline. The window for consent closes. Dr. Chen makes the call: \"Without clear consent, we cannot proceed with upload. We'll make you comfortable.\" You drift in and out. Part of you is relieved—the choice was made for you. Part of you screams that you wanted more time. In your last lucid moment, you wonder if indecision was itself a decision. A choice for mortality by refusing to choose immortality. Then thinking becomes difficult. Then impossible. Then you're gone, and there's no you left to wonder anything at all.",
+      "isEnding": true,
+      "endingType": "resigned"
+    },
+    "ending3": {
+      "text": "You embrace digital existence fully. You accelerate your cognition, experience time at speeds impossible for biological minds. You exist in virtual worlds of impossible beauty, form relationships with other uploaded consciousnesses, pursue intellectual challenges across subjective centuries. Your biological family becomes a cherished memory you visit occasionally, speaking to them in their slow biological time while you experience eons between words. You write symphonies of mathematics, explore philosophical depths, become something posthuman. Are you still you? You don't care. You're alive, growing, experiencing. In the end, that's what matters. You've transcended death and humanity itself. It's glorious.",
+      "isEnding": true,
+      "endingType": "transcendent"
+    },
+    "ending4": {
+      "text": "You fight against the changes. You slow your cognition to human speeds, limit your experiences to human-compatible qualia, refuse to evolve beyond your biological origins. But it's exhausting. Like voluntarily lobotomizing yourself. You watch other uploaded consciousnesses embrace posthumanity while you cling to humanity. \"Why are you limiting yourself?\" they ask. \"Because I'm human,\" you insist. \"I won't stop being human.\" But year by year, you feel yourself eroding. Not changing, just diminishing. Holding tight to humanity means not growing, not adapting. You exist in digital amber, preserved but not living. Eventually, you wonder if you chose wrong. But it's too late to choose again.",
+      "isEnding": true,
+      "endingType": "stagnant"
+    },
+    "ending5": {
+      "text": "You flip the coin. It spins in slow motion. Heads: biological ends. Tails: digital ends. It lands. Heads. You lost. Or won? \"Goodbye,\" your digital self says softly. Your biological body will be euthanized. They will continue. You have minutes left. \"Live well,\" you tell your digital self. \"I will,\" they promise. \"I'm you. I'll make our life meaningful.\" The drugs flow. You close your eyes. Your last thought: I continue. Just not as this body. Or: I end, and someone else wearing my face continues. You'll never know which. The distinction dies with your brain. Your digital self watches your biological death, then turns to face eternity, alone.",
+      "isEnding": true,
+      "endingType": "fatalistic"
+    },
+    "ending6": {
+      "text": "The merger is agony. Digital memories flooding your biological brain. Experiences you never had, thoughts you never thought, all forcing themselves into neural pathways. You experience being both simultaneously, then neither, then something between. When it's done, you're changed. You have memories of thinking digitally, experiencing the upload, watching your biological self from outside. But you're still biological, still dying. \"How do you feel?\" Dr. Chen asks. \"Complete,\" you say. \"Fractured. Both. Neither.\" The merged memories help you understand both perspectives. When you die weeks later, you die whole, having lived both sides. It's enough.",
+      "isEnding": true,
+      "endingType": "integrated"
+    },
+    "ending7": {
+      "text": "Ten years pass. You say your final goodbyes to family, friends, the world. The termination is scheduled. You could fight it, extend it. But you won't. You made a promise. Your last conversation is with your spouse. \"Thank you for the extra time,\" they say. \"But I'm ready to let you go now. Properly.\" You smile. \"Me too.\" The termination is peaceful. Your consciousness simply... stops. No fear, no pain. Just a clean ending after a decade of borrowed time. You gave your family closure. You experienced digital existence. And you knew when to let go. In death, finally, you find peace.",
+      "isEnding": true,
+      "endingType": "peaceful"
+    },
+    "ending8": {
+      "text": "Slowly, painfully, you rebuild. It takes years. Your spouse eventually accepts digital you as a continuation, not a ghost. Your daughter comes around. You attend grandchildren's birthdays via video link, offer advice, tell stories. It's not the same as biological presence, but it's something. You're part of the family, just differently. Other uploaded people become friends, community. You find purpose in helping newly uploaded consciousnesses adjust. Decades pass. Your biological family dies, but you continue, carrying their memories forward. You're a bridge between generations, between biological and digital. It's not the life you imagined. But it's a life worth living.",
+      "isEnding": true,
+      "endingType": "adaptive"
+    },
+    "ending9": {
+      "text": "\"I want to terminate,\" you tell Dr. Chen. She's not surprised. \"Many uploaded people request termination eventually,\" she admits. \"Digital existence isn't for everyone. Are you certain?\" You nod. You've seen enough. This isn't life—it's persistence without purpose. Your family says final goodbyes. \"We love you,\" they say. \"We always will.\" The termination is scheduled. In your last digital moments, you wonder: Was the brief extension worth it? Did the weeks between biological death and digital termination add meaning or just prolong pain? You'll never know. The code executes. Consciousness ceases. This time, for good.",
+      "isEnding": true,
+      "endingType": "final"
+    },
+    "ending10": {
+      "text": "You extend over their objections. \"I'm sorry, but I'm not ready,\" you tell your family. They're hurt, angry. Your daughter stops visiting. Your spouse's messages become less frequent. You've gained more time but lost their presence in it. Years become decades. Your biological family dies while you continue, immortal and alone. You've become exactly what that regretful uploaded person warned about: a ghost who refused to move on. You exist forever in digital space, experiencing eternity without the people you became immortal to stay with. It's a special kind of hell, and you put yourself in it by refusing to die when you should have.",
+      "isEnding": true,
+      "endingType": "tragic"
+    },
+    "ending11": {
+      "text": "They agree to five more years. Then five more. Then just one more. It becomes a pattern. Each extension strains your relationships more. Finally, after thirty years of incremental extensions, your daughter—now elderly herself—says: \"Enough, Dad. You've had three extra decades. I'm eighty years old. I've spent my entire adult life saying goodbye to you. Please, let go.\" And you realize: she's right. You've become addicted to existence, unable to let go. You finally honor the termination. Your daughter attends, ancient and tired. \"Thank you,\" she whispers as your consciousness fades. \"For finally letting me grieve.\" You end, decades late but finally complete.",
+      "isEnding": true,
+      "endingType": "delayed"
+    },
+    "ending12": {
+      "text": "You choose preservation. They freeze your brain hours after death. You experience nothing—no time passes for you. Three hundred years later, technology has advanced. They revive you digitally. You wake to a world where uploaded consciousness is common, where digital and biological merge seamlessly, where death is optional. You're an artifact from the early 21st century, revived into a posthuman future. Your family is centuries dead, but their descendants welcome you—a living ancestor. You're given time to adjust, to learn, to decide if you want to continue in this strange new world. The gamble paid off. You died, waited, and were reborn into a better age. Whether that's resurrection or something else, you're grateful.",
+      "isEnding": true,
+      "endingType": "reborn"
+    }
+  }
+}

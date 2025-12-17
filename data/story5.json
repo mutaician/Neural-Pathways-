@@ -1,0 +1,394 @@
+{
+  "id": "story5",
+  "title": "The Panopticon Protocol",
+  "description": "You work for a tech company that can predict crimes before they happen. Perfect security or dystopian nightmare? The choice is yours.",
+  "theme": "Surveillance vs Privacy",
+  "startNode": "node1",
+  "nodes": {
+    "node1": {
+      "text": "Your workstation at Sentinel Systems displays a red alert. Subject #4729 has been flagged by the PreCrime algorithm—87% probability of committing armed robbery within 72 hours. You see their face: Marcus Chen, age 24, no criminal record. The AI analyzed his social media, purchases, location history, biometrics, everything. He's desperate, in debt, showing patterns consistent with pre-criminal behavior. Your job is to decide: refer to police for preventive intervention, or clear as false positive. Your supervisor reminds you: \"Since PreCrime launched, violent crime is down 64%. We're saving lives.\" But you wonder: By arresting people for crimes they haven't committed yet?",
+      "choices": [
+        {
+          "text": "Flag for intervention—prevent the crime",
+          "nextNode": "node2"
+        },
+        {
+          "text": "Clear as false positive—innocent until proven guilty",
+          "nextNode": "node3"
+        },
+        {
+          "text": "Dig deeper into Marcus Chen's data before deciding",
+          "nextNode": "node4"
+        }
+      ]
+    },
+    "node2": {
+      "text": "You flag Marcus Chen. Within hours, police visit his apartment for a 'wellness check.' They find nothing illegal, but the visit goes on his permanent record. Marcus loses a job opportunity due to the background check flag. Two months later, you see a news story: Marcus Chen, arrested for armed robbery. The algorithm was right. He did it after losing his job—the job he lost because you flagged him. Did the intervention cause the crime it predicted? Or would he have done it anyway? The circular causality makes your head hurt.",
+      "choices": [
+        {
+          "text": "Feel validated—the system works, he committed a crime",
+          "nextNode": "node5"
+        },
+        {
+          "text": "Feel responsible—you created a self-fulfilling prophecy",
+          "nextNode": "node6"
+        },
+        {
+          "text": "Question the entire PreCrime system",
+          "nextNode": "node7"
+        }
+      ]
+    },
+    "node3": {
+      "text": "You clear Marcus Chen as a false positive. Three days later, he robs a convenience store at gunpoint. The clerk is shot, paralyzed for life. The news identifies Marcus Chen, noting that Sentinel's algorithm had flagged him—but someone cleared him. Your supervisor calls you in. \"That someone was you,\" she says quietly. \"The clerk is suing. The media is asking how we missed this. And I need to know: Why did you clear him?\" You stutter about civil liberties, presumption of innocence. She cuts you off. \"Those principles just cost someone their ability to walk. Was it worth it?\"",
+      "choices": [
+        {
+          "text": "Stand by your decision—rights matter more than outcomes",
+          "nextNode": "node8"
+        },
+        {
+          "text": "Accept responsibility and advocate for more aggressive intervention",
+          "nextNode": "node9"
+        },
+        {
+          "text": "Resign from Sentinel—you can't make these choices",
+          "nextNode": "node10"
+        }
+      ]
+    },
+    "node4": {
+      "text": "You dive into Marcus's data. The algorithm is right—he's financially desperate, searching terms like 'fast cash,' 'quick money,' visiting areas near previous robberies. But you also see: job applications, budgeting spreadsheets, searches for 'emergency assistance programs.' He's trying to solve his problems legally. The algorithm weighs the criminal patterns more heavily, but the legitimate efforts are there too. You have enough data to justify either choice. That's the problem—infinite data, no wisdom. What if you reached out to Marcus directly? Offered help instead of intervention or clearance?",
+      "choices": [
+        {
+          "text": "Use company resources to send Marcus financial assistance info",
+          "nextNode": "node11"
+        },
+        {
+          "text": "Flag for intervention—the criminal patterns are too strong",
+          "nextNode": "node2"
+        },
+        {
+          "text": "Contact Marcus anonymously and warn him he's being watched",
+          "nextNode": "node12"
+        }
+      ]
+    },
+    "node5": {
+      "text": "You double down on the system. Over months, you flag hundreds. Most don't commit crimes—whether because of intervention or because they never would have, you can't know. But violent crime in your district drops to historic lows. You're promoted to Senior Analyst. Your team expands PreCrime to include fraud, harassment, hate crimes. The algorithms get better, more predictive. One day, the system flags someone familiar: your college roommate, Sarah. 73% probability of corporate espionage within 30 days. You know Sarah. She's not a criminal. But then again, you didn't think Marcus was either. And the system is rarely wrong.",
+      "choices": [
+        {
+          "text": "Flag Sarah—the system doesn't care about personal relationships",
+          "nextNode": "node13"
+        },
+        {
+          "text": "Clear Sarah—you know her, the algorithm doesn't",
+          "nextNode": "node14"
+        },
+        {
+          "text": "Recuse yourself and have someone else review her case",
+          "nextNode": "node15"
+        }
+      ]
+    },
+    "node6": {
+      "text": "The guilt weighs on you. You created the conditions for Marcus's crime by flagging him in the first place. You start noticing the pattern everywhere: people flagged by PreCrime face discrimination, job loss, social stigma. Even those who never commit crimes. The intervention itself damages them. You take your concerns to your supervisor. \"We're creating the criminals we're supposed to prevent,\" you argue. She sighs. \"Maybe. But crime is still down overall. Some false positives, some negative effects, but net positive outcome. Unless you have a better system?\" You don't. Just objections without solutions.",
+      "choices": [
+        {
+          "text": "Accept the tradeoffs—imperfect system, but better than nothing",
+          "nextNode": "node16"
+        },
+        {
+          "text": "Work to reform PreCrime from within",
+          "nextNode": "node17"
+        },
+        {
+          "text": "Become a whistleblower—expose the system's flaws",
+          "nextNode": "node18"
+        }
+      ]
+    },
+    "node7": {
+      "text": "You begin questioning everything. The more you study PreCrime, the more problems you see. The algorithm is trained on historical crime data—which reflects biased policing. It flags Black and Brown people at higher rates. It considers poverty indicators as crime predictors, effectively criminalizing being poor. It treats mental health crises as pre-criminal behavior. The system isn't predicting crime—it's encoding systemic inequality into code and calling it objective. You compile a report. Your supervisor reads it, then looks at you sadly. \"Everything you said is true. Now what?\"",
+      "choices": [
+        {
+          "text": "Advocate for completely shutting down PreCrime",
+          "nextNode": "node19"
+        },
+        {
+          "text": "Propose specific reforms to address bias",
+          "nextNode": "node17"
+        },
+        {
+          "text": "Leak your findings to journalists",
+          "nextNode": "node18"
+        }
+      ]
+    },
+    "node8": {
+      "text": "\"Rights matter more than outcomes,\" you insist. \"If we arrest people for crimes they haven't committed, we're the criminals.\" You're fired. The lawsuit proceeds. You testify about civil liberties, privacy rights, the presumption of innocence. Half the country calls you a hero. Half calls you complicit in the clerk's injury. You become a prominent voice against predictive policing, writing, speaking, advocating. But you never stop seeing that clerk's face, wondering: Could you have prevented their suffering? Does being right about principles make you wrong about that specific choice? The question never leaves you.",
+      "choices": [
+        {
+          "text": "Continue fighting against PreCrime systems publicly",
+          "nextNode": "ending1"
+        },
+        {
+          "text": "Privately doubt your choice despite public advocacy",
+          "nextNode": "ending2"
+        },
+        {
+          "text": "Seek meeting with the clerk to apologize",
+          "nextNode": "node20"
+        }
+      ]
+    },
+    "node9": {
+      "text": "\"You're right,\" you tell your supervisor. \"I was wrong to prioritize abstract principles over concrete safety.\" You become Sentinel's most aggressive analyst, flagging anyone above 50% probability. Crime plummets. So does civil liberty. Thousands are flagged monthly. Most receive 'preventive counseling'—mandatory therapy, social services, monitoring. It's invasive, but crime stays low. Years pass. You're nationally recognized for making your city the safest in America. Then the system flags you: 68% probability of unauthorized data disclosure. You've been researching PreCrime's legal boundaries. The algorithm thinks you're about to become a whistleblower.",
+      "choices": [
+        {
+          "text": "Accept your own flagging—the system is fair",
+          "nextNode": "node21"
+        },
+        {
+          "text": "Realize the system has become tyrannical",
+          "nextNode": "node22"
+        },
+        {
+          "text": "Use your position to delete your own flag",
+          "nextNode": "node23"
+        }
+      ]
+    },
+    "node10": {
+      "text": "You resign. The choice is too heavy, the responsibility too great. You take a job at a library, helping people find books. It's peaceful. But you can't escape PreCrime—it's spreading to other cities, other companies. One day, you're flagged yourself: 71% probability of anti-government activism. True enough—you've been attending protests against predictive policing. Police visit your home for a 'wellness check.' They're polite but thorough. Your neighbors watch. Word spreads. The library gets calls questioning your background. You realize: There's no escaping the system. Even resignation is tracked, flagged, predicted. You've become a subject, not an analyst.",
+      "choices": [
+        {
+          "text": "Fight back—become the activist they predicted",
+          "nextNode": "ending1"
+        },
+        {
+          "text": "Stay quiet and hope to be left alone",
+          "nextNode": "ending3"
+        },
+        {
+          "text": "Leave the country to escape surveillance",
+          "nextNode": "node24"
+        }
+      ]
+    },
+    "node11": {
+      "text": "You use Sentinel's community outreach program to send Marcus information on emergency assistance: food banks, debt counseling, job training. It's borderline unauthorized use of surveillance data, but it's help, not punishment. You clear him in the system. A month later, Marcus posts on social media thanking an 'anonymous angel' who sent him resources at his lowest point. He got into a job training program, is rebuilding his life. No robbery. No victim. Just a person who needed help, not prediction. You've proven intervention can be supportive, not punitive. But your supervisor notices the irregular data access. \"What did you do?\"",
+      "choices": [
+        {
+          "text": "Confess and advocate for supportive intervention as policy",
+          "nextNode": "node25"
+        },
+        {
+          "text": "Deny it and delete the evidence",
+          "nextNode": "node26"
+        },
+        {
+          "text": "Resign before you can be fired",
+          "nextNode": "node10"
+        }
+      ]
+    },
+    "node12": {
+      "text": "You create an anonymous email account and send Marcus a message: \"You're being watched by a predictive crime system. Your financial desperation has flagged you as high-risk. I'm telling you this so you can make informed choices. Get help. Stay away from crime. They're watching.\" It's completely unauthorized. Marcus responds publicly on social media, exposing Sentinel's surveillance. The backlash is immediate. Privacy advocates rally. Lawsuits are filed. Sentinel's stock crashes. You're identified as the leaker through digital forensics. You're fired, possibly facing criminal charges. But you've sparked a national debate about predictive surveillance.",
+      "choices": [
+        {
+          "text": "Embrace whistleblower role and fight publicly",
+          "nextNode": "ending1"
+        },
+        {
+          "text": "Cooperate with investigators to reduce charges",
+          "nextNode": "ending4"
+        },
+        {
+          "text": "Go underground and continue leaking",
+          "nextNode": "node27"
+        }
+      ]
+    },
+    "node13": {
+      "text": "You flag Sarah. She's investigated, cleared, but the damage is done. She knows someone reported her. She digs, finds out it was you. She calls, furious. \"We were friends,\" she says. \"You know I'm not a criminal.\" \"The data suggested—\" you start. \"Fuck the data,\" she cuts you off. \"I'm a person, not a probability. You chose an algorithm over fifteen years of friendship.\" She hangs up. You never speak again. Years later, you wonder: What did that friendship cost? What did that clearance buy? Perfect objectivity requires sacrificing human connection. You achieved it. You're not sure it was worth it.",
+      "isEnding": true,
+      "endingType": "isolated"
+    },
+    "node14": {
+      "text": "You clear Sarah without investigation. Two weeks later, she's arrested for stealing trade secrets from her employer. The algorithm was right. She was desperate—medical debt from her mother's treatment. She made a desperate choice. Your personal bias blinded you. Your supervisor is disappointed. \"This is why we can't rely on human judgment,\" she says. \"Algorithms don't play favorites.\" You're demoted. Sarah goes to prison. She doesn't blame you for clearing her—she made her choices. But you blame yourself for not seeing what the data saw. Perhaps humans are too compromised to make these decisions fairly. Perhaps we need the cold objectivity of code.",
+      "isEnding": true,
+      "endingType": "disillusioned"
+    },
+    "node15": {
+      "text": "You recuse yourself. A colleague reviews Sarah's case objectively. They flag her. The investigation reveals she was approached by a competitor offering to pay off her mother's medical debt in exchange for company secrets. She hadn't decided yet—was still wrestling with it. The intervention prevents the crime. Sarah is grateful, actually. \"I was considering it,\" she admits to you later. \"The system saved me from myself.\" You're relieved. The system worked. Except... you think about all the people who were merely considering crime, who never would have followed through. Are thoughts criminal now? Where's the line between temptation and intent?",
+      "choices": [
+        {
+          "text": "Accept that preventing consideration is preventing crime",
+          "nextNode": "ending5"
+        },
+        {
+          "text": "Worry that we're criminalizing thought itself",
+          "nextNode": "node7"
+        },
+        {
+          "text": "Focus on individual outcomes, not systematic concerns",
+          "nextNode": "node16"
+        }
+      ]
+    },
+    "node16": {
+      "text": "You accept the tradeoffs. No system is perfect. PreCrime reduces harm overall, even if individual cases are messy. You continue working, making difficult calls, trying to do more good than harm. Years pass. Crime stays low. Civil liberties erode gradually—most people barely notice, or accept it as the price of safety. You retire at sixty, having flagged thousands of people, prevented countless crimes, and violated the privacy of millions. At your retirement party, your supervisor toasts: \"To pragmatism over purity.\" You drink, wondering if history will judge you a hero or an enabler of tyranny. Maybe both.",
+      "isEnding": true,
+      "endingType": "ambiguous"
+    },
+    "node17": {
+      "text": "You lead an internal reform effort. Propose bias audits, transparency measures, appeals processes, oversight boards. Some reforms pass. The algorithm is retrained on better data. Bias decreases. Accountability increases. PreCrime becomes more just, more legitimate. But also less effective—crime prevention rates drop from 64% to 41%. Your supervisor points this out. \"Your reforms saved civil liberties but cost lives. The crimes that weren't prevented—those victims are real. Was the trade worth it?\" You don't have a good answer. Justice and safety are in tension. You reduced one problem by accepting more of another.",
+      "isEnding": true,
+      "endingType": "compromise"
+    },
+    "node18": {
+      "text": "You leak everything to journalists. Internal documents, algorithm code, bias reports, false positive rates. The exposé is devastating. Sentinel's stock collapses. Multiple lawsuits are filed. Congressional hearings are scheduled. You're fired and sued. But you've blown open a system that needed scrutiny. Public debate rages. Some cities ban PreCrime. Others expand it, arguing the flaws can be fixed. You become a prominent privacy advocate, testifying, speaking, writing. You're broke, unemployed, and receiving death threats from people who think you've made cities less safe. But you sleep well, certain you did right.",
+      "isEnding": true,
+      "endingType": "principled"
+    },
+    "node19": {
+      "text": "You advocate for completely shutting down PreCrime. \"The entire premise is wrong,\" you argue. \"We can't arrest people for crimes they haven't committed. It's fundamentally unjust.\" You're ignored internally, so you go external. Media campaigns, policy papers, grassroots organizing. You build a coalition. After three years, you succeed—a federal ban on predictive policing passes. PreCrime is shut down nationwide. Six months later, violent crime is up 47%. A mass shooting kills twelve people. The shooter had been flagged by PreCrime before the ban. Your opponents blame you. \"Those deaths are on your hands,\" they say. Maybe they're right. Maybe some deaths are the cost of freedom.",
+      "choices": [
+        {
+          "text": "Accept the cost—liberty requires risk",
+          "nextNode": "ending1"
+        },
+        {
+          "text": "Regret the ban—you didn't anticipate the consequences",
+          "nextNode": "ending6"
+        },
+        {
+          "text": "Argue the problem is broader than PreCrime could solve anyway",
+          "nextNode": "ending7"
+        }
+      ]
+    },
+    "node20": {
+      "text": "You contact the paralyzed clerk, asking to meet. They agree, curious. You explain everything: your decision, your reasoning, your regret. They listen quietly. \"I appreciate you coming,\" they finally say. \"But your principles didn't stop the bullet that hit my spine. I understand why you did it. I even agree with you politically. But me personally? I'm the cost of your ethics. I live with that daily.\" You apologize. They accept. There's no forgiveness, but there's understanding. You leave knowing: Rights are abstract. Consequences are concrete. You chose one over the other. They'll never walk again.",
+      "isEnding": true,
+      "endingType": "sobering"
+    },
+    "node21": {
+      "text": "\"Flag me,\" you tell your supervisor. \"If the system is fair, it applies to everyone.\" You're investigated. They find nothing criminal—you were researching legal boundaries, not planning to violate them. You're cleared, but the experience is chilling. Being on the other side of surveillance shows you how invasive it is. Colleagues look at you differently. The stain of suspicion remains. You continue working, but with new empathy for those flagged. You start advocating for reforms from within. Your supervisor notices the change. \"The system works,\" she says. \"You were tempted, we caught it, you didn't follow through. Exactly as designed.\" Was it? Or did it just make you afraid to question?",
+      "choices": [
+        {
+          "text": "Accept her framing—the system works as designed",
+          "nextNode": "ending5"
+        },
+        {
+          "text": "Realize the system creates fear, not just safety",
+          "nextNode": "node22"
+        }
+      ]
+    },
+    "node22": {
+      "text": "Being flagged yourself crystallizes everything. This is tyranny. Well-intentioned, data-driven, effective tyranny—but tyranny nonetheless. A system that monitors everyone, predicts dissent, and intervenes before thoughts become actions. You've helped build a panopticon. The algorithm doesn't predict crime—it prevents deviation from accepted behavior. And you've been its agent. You feel sick. Your supervisor sees your face. \"I know that look,\" she says. \"The moment of realization. About half our analysts go through it. Most rationalize and continue. Some quit. A few become problems. Which will you be?\"",
+      "choices": [
+        {
+          "text": "Become a problem—sabotage the system from within",
+          "nextNode": "node28"
+        },
+        {
+          "text": "Quit and go public as a whistleblower",
+          "nextNode": "node18"
+        },
+        {
+          "text": "Rationalize and continue—maybe you're overreacting",
+          "nextNode": "ending8"
+        }
+      ]
+    },
+    "node23": {
+      "text": "You use your administrative access to delete your own flag. It's easy—too easy. You wonder how many other analysts have done the same. If everyone with power can exempt themselves from surveillance, the system only controls the powerless. That's not justice. That's oppression with extra steps. You sit with this knowledge for days. Then you notice: the system flagged your deletion. Of course it did. Surveillance surveillances the surveillers. Your supervisor calls you in. \"Deleting your own flag is a crime,\" she says. \"I'm required to report this. Unless you have a good explanation?\" You don't. Just the realization that you've become exactly what the system exists to catch.",
+      "choices": [
+        {
+          "text": "Confess everything and accept consequences",
+          "nextNode": "ending4"
+        },
+        {
+          "text": "Try to talk your way out of it",
+          "nextNode": "node29"
+        },
+        {
+          "text": "Flee before you can be arrested",
+          "nextNode": "node24"
+        }
+      ]
+    },
+    "node24": {
+      "text": "You flee to a country without extradition treaties or surveillance infrastructure. You think you're free. But Sentinel's algorithms are being licensed globally. Within a year, your adopted country implements its own PreCrime system, trained on American data. You're flagged again: foreign fugitive, tech worker with sensitive knowledge, 83% probability of industrial espionage. The irony is crushing. There's nowhere left to run. Surveillance is global. You live as a nomad, moving between jurisdictions, staying off-grid, constantly monitored and evading. It's exhausting. You're free in theory, hunted in practice. This is the world you helped create.",
+      "isEnding": true,
+      "endingType": "dystopian"
+    },
+    "node25": {
+      "text": "You confess. \"I used surveillance data to help someone instead of harm them. I think we should adopt supportive intervention as standard policy.\" Your supervisor is intrigued. Together, you pilot a new program: PreSupport. Instead of punitive intervention, flagged individuals receive resources, counseling, job assistance. It works. Crime prevention rates stay high, but without the stigma and trauma. You've reformed the system from within. PreSupport becomes national policy. You're promoted. But critics argue you've made the surveillance state more palatable, not less oppressive. \"Kindly authoritarianism is still authoritarianism,\" they say. Maybe. But people are safer and supported. Isn't that worth something?",
+      "isEnding": true,
+      "endingType": "progressive"
+    },
+    "node26": {
+      "text": "You delete the evidence and lie. \"I don't know what you're talking about.\" Your supervisor looks unconvinced but doesn't press. You've gotten away with it. But the guilt and fear remain. You start noticing how easily the system can be manipulated by those with access. You, your supervisor, the executives—all exempt from true oversight. The surveillance state has a ruling class, and you're in it. You continue working, but with growing cynicism. Eventually, you quit and write an anonymous memoir exposing the corruption. It's published to acclaim. Sentinel identifies you as the author through linguistic analysis. They sue. Your corruption is exposed. You lose everything. Turns out, nothing is truly anonymous in a surveillance state.",
+      "isEnding": true,
+      "endingType": "cautionary"
+    },
+    "node27": {
+      "text": "You go underground. Continue leaking Sentinel's secrets from hiding. You become a digital ghost, moving between safe houses, using encryption, staying ahead of the algorithms. You release documents showing the full scope of surveillance: not just crime prediction, but political profiling, corporate espionage, government overreach. You're a hero to privacy advocates, a terrorist to security hawks. Years pass in hiding. You've exposed so much, changed so many laws, protected so many people. But you live in constant fear, never seeing family, always alone. You've sacrificed everything for a cause. History will probably vindicate you. But you'll likely never live to see it.",
+      "isEnding": true,
+      "endingType": "martyrdom"
+    },
+    "node28": {
+      "text": "You become a saboteur. Subtle changes to algorithms, introducing noise into data, clearing people who should be flagged, flagging people who shouldn't be. You're careful, slow, patient. Over months, PreCrime's accuracy degrades. Crime rates tick upward. Confidence in the system wavers. You're causing the chaos you once prevented. But you tell yourself it's necessary—destroying the tools of tyranny from within. Then your sabotage clears a man who kills three people. You didn't mean for that to happen. But your hands have blood on them now. You're no better than what you fought. Maybe worse. You turn yourself in.",
+      "isEnding": true,
+      "endingType": "tragic"
+    },
+    "node29": {
+      "text": "\"It was a test,\" you lie. \"I wanted to see if the system would catch flag deletion. It did. The security works.\" Your supervisor isn't buying it. \"That's a weak excuse,\" she says. But she also doesn't want the scandal of a senior analyst being flagged and deleting evidence. \"I'm going to accept your explanation officially,\" she says carefully. \"But I'm also going to watch you very carefully from now on.\" You're on permanent probation. Every action monitored. Every decision second-guessed. You've become what everyone else in the system is: constantly surveilled, never trusted, always suspect. You finally understand what you've been inflicting on others. It's hell.",
+      "isEnding": true,
+      "endingType": "ironic"
+    },
+    "ending1": {
+      "text": "You become a prominent activist against surveillance. Years of fighting, testifying, organizing. You build a movement. Slowly, regulations tighten. Oversight increases. Privacy rights are strengthened. PreCrime systems are banned in several states. You've made a difference, though the fight is never-ending. New technologies, new threats to privacy, new battles. But you're on the right side of history, you're certain of it. On your deathbed, surrounded by fellow activists, someone asks: \"Was it worth it? All those years fighting?\" You smile. \"Every moment.\" You defended human dignity against the machines. That matters more than safety, more than certainty, more than life itself.",
+      "isEnding": true,
+      "endingType": "triumphant"
+    },
+    "ending2": {
+      "text": "Publicly, you're a hero of privacy rights. Privately, you're haunted by that paralyzed clerk, by the crimes you could have prevented. You give speeches about liberty while dreaming of victims. Your activism is successful—PreCrime is heavily restricted. But every news report of a violent crime makes you wonder: Could the old system have stopped this? You live with cognitive dissonance: beliefs you're certain of intellectually, doubts that plague you emotionally. On your deathbed, you still don't know if you did the right thing. You defended principles you believed in. But the cost was paid by others. You'll die uncertain, and perhaps that uncertainty is the only honest position.",
+      "isEnding": true,
+      "endingType": "uncertain"
+    },
+    "ending3": {
+      "text": "You keep your head down, try to live quietly. But quiet resistance to surveillance is still flagged as suspicious. Your flag never quite goes away. Jobs are harder to get. Housing applications are rejected. You're not arrested, but you're never fully free. You exist in a gray zone—not criminal but not trusted, not imprisoned but not liberated. It's a specific kind of hell: the punishment without crime, the suspicion without evidence, the surveillance without end. You grow old in this liminal space, neither safe nor free, watching the world become one giant Panopticon. Your final thought: I should have fought harder. But it's too late by then.",
+      "isEnding": true,
+      "endingType": "resigned"
+    },
+    "ending4": {
+      "text": "You cooperate with investigators, accept a plea deal. Minimal jail time, community service, permanent record. You're released into a world that knows your face, knows your crime—whistleblowing or data theft, depending on who's asked. Some call you a hero. Most just see a criminal. Employment is difficult. Relationships are strained. But you're free, technically. And you did spark reform. Sentinel Systems implemented better oversight, more transparency. Not everything you fought for, but something. You live a quiet life afterward, neither proud nor ashamed. You did what felt right at the time. You paid the price. That's all anyone can do.",
+      "isEnding": true,
+      "endingType": "realistic"
+    },
+    "ending5": {
+      "text": "You accept that preventing consideration is preventing crime. Thoughts become actions if unchecked, so why wait? You become comfortable with the surveillance state, even embrace it. You rise through Sentinel's ranks, eventually becoming CEO. Under your leadership, PreCrime expands: political extremism, corporate fraud, even interpersonal violence. Crime drops to historic lows. So does freedom. But people are safe, healthy, controlled. You've built a peaceful dystopia. On your deathbed, you're celebrated as the person who ended crime. The question of whether that was worth ending freedom dies with you, unanswered and perhaps unanswerable.",
+      "isEnding": true,
+      "endingType": "dystopian"
+    },
+    "ending6": {
+      "text": "You regret the ban. The crime spike, the victims, the suffering—you contributed to all of it by destroying a system that, however flawed, saved lives. You recant your opposition. \"I was wrong,\" you write. \"PreCrime had problems, but abolition wasn't the answer. Reform was.\" The about-face destroys your credibility. Both sides abandon you. Pro-surveillance people don't trust your new position. Anti-surveillance people feel betrayed. You die alone, unmourned, having fought passionately on both sides and convinced no one. Maybe the lesson is: extreme positions on complex problems are always wrong. Or maybe you just lacked the courage to stay committed. You'll never know.",
+      "isEnding": true,
+      "endingType": "regretful"
+    },
+    "ending7": {
+      "text": "\"The problem is broader than PreCrime could solve,\" you argue. \"We focused on prediction and ignored prevention. Address poverty, mental health, education, opportunity—and you won't need algorithms to predict crime because there'll be less crime to predict.\" It's a harder sell than simple technological solutions, but you persist. You transition from privacy activist to policy advocate. Work on root causes rather than surveillance symptoms. Progress is slow, incomplete, frustrating. But decades later, crime is down—not through prediction, but through social investment. You've proven the better path. On your deathbed, you're satisfied. You didn't just fight against a bad solution. You worked toward a good one.",
+      "isEnding": true,
+      "endingType": "hopeful"
+    },
+    "ending8": {
+      "text": "You rationalize. Maybe you overreacted. The system has flaws, but all systems do. It saves lives. You compartmentalize and continue working. Years blend together. You flag people, prevent crimes, violate privacy. It becomes routine. Mechanical. You stop thinking about the implications. Retirement comes eventually. You're honored, pensioned, forgotten. In your final years, you wonder: Did I build something valuable or something terrible? The question has no clear answer. Maybe that's the truth of it—surveillance is neither purely good nor evil, but a tool we wield imperfectly, with consequences we can't fully predict or control. You die with that unsatisfying but honest uncertainty.",
+      "isEnding": true,
+      "endingType": "ambiguous"
+    }
+  }
+}

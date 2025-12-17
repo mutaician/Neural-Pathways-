@@ -1,0 +1,352 @@
+{
+  "id": "story3",
+  "title": "The Genesis Code",
+  "description": "Advanced genetic engineering makes designer babies possible. You're pregnant, and every choice about your child's DNA weighs on your conscience.",
+  "theme": "Genetic Engineering Ethics",
+  "startNode": "node1",
+  "nodes": {
+    "node1": {
+      "text": "The genetic counselor slides the tablet across the desk. \"Congratulations on your pregnancy,\" Dr. Reeves says with a practiced smile. \"Now, let's design your baby.\" The interface is sleek, intuitive—like customizing a video game character. Health: eliminate 99% of genetic diseases. Intelligence: boost cognitive potential by 30%. Athletic ability: optimize muscle development. Eye color, height, temperament. Everything is adjustable. Your partner squeezes your hand. \"This feels wrong,\" they whisper. But is it? You can prevent your child from suffering. Isn't that what parents do?",
+      "choices": [
+        {
+          "text": "Modify only for health—eliminate genetic diseases",
+          "nextNode": "node2"
+        },
+        {
+          "text": "Go full enhancement—give your child every advantage",
+          "nextNode": "node3"
+        },
+        {
+          "text": "Decline all modifications—natural conception only",
+          "nextNode": "node4"
+        }
+      ]
+    },
+    "node2": {
+      "text": "You select the medical package: no genetic diseases, no predisposition to cancer, heart disease, Alzheimer's. Dr. Reeves nods approvingly. \"A conservative but compassionate choice.\" Then she points to another option: \"We've also detected a genetic marker for clinical depression. Not a disease per se, but it significantly increases suffering. Would you like to eliminate it?\" Your partner had depression in their twenties. \"That shaped who I am,\" they say quietly. \"The darkness, but also the empathy it taught me.\" Where does disease end and identity begin?",
+      "choices": [
+        {
+          "text": "Remove the depression marker—it's suffering prevention",
+          "nextNode": "node5"
+        },
+        {
+          "text": "Keep the marker—struggle builds character",
+          "nextNode": "node6"
+        },
+        {
+          "text": "Ask your partner to decide about their genetic legacy",
+          "nextNode": "node7"
+        }
+      ]
+    },
+    "node3": {
+      "text": "You select everything: health, intelligence, athleticism, creativity, even minor aesthetics. Your child will be exceptional. \"Excellent,\" Dr. Reeves says. \"Your child will have an estimated IQ of 145-160, peak physical condition, and enhanced social cognition.\" The price is substantial—$500,000. But it's an investment in your child's future. Then she lowers her voice: \"Unofficially, we also offer the Legacy Package. Traits like leadership, charisma, ambition. Not strictly legal yet, but we have clients who want their children to be... remarkable. Interested?\"",
+      "choices": [
+        {
+          "text": "Add the Legacy Package—go all in",
+          "nextNode": "node8"
+        },
+        {
+          "text": "Stick with legal enhancements only",
+          "nextNode": "node9"
+        },
+        {
+          "text": "Reconsider—this is too much control",
+          "nextNode": "node10"
+        }
+      ]
+    },
+    "node4": {
+      "text": "\"We want a natural birth,\" you say. Dr. Reeves' smile tightens. \"I understand the sentiment. But I'm ethically obligated to inform you: your genetic screening shows your child has a 40% chance of inheriting cystic fibrosis. We can eliminate that with a simple modification. Choosing not to is... well, some would call it child endangerment.\" Your partner goes pale. You didn't know you were both carriers. \"We're talking about a life of medical treatments, reduced lifespan, significant suffering,\" Dr. Reeves continues. \"Still want to stay natural?\"",
+      "choices": [
+        {
+          "text": "Modify only for the cystic fibrosis—nothing else",
+          "nextNode": "node2"
+        },
+        {
+          "text": "Accept the risk—natural conception means natural outcomes",
+          "nextNode": "node11"
+        },
+        {
+          "text": "Ask for time to think and research",
+          "nextNode": "node12"
+        }
+      ]
+    },
+    "node5": {
+      "text": "You remove the depression marker. Months later, your daughter Zoe is born perfect and healthy. She grows into a relentlessly cheerful child. At five, she asks why Grandpa is sad. You explain death, loss, grief. She listens, nods, but doesn't seem to truly understand. At fifteen, her best friend dies in an accident. Zoe is sad, but recovers in days. \"I don't think I feel things the way others do,\" she tells you. \"Am I broken?\" You realize: by removing the capacity for deep sadness, you may have diminished her capacity for deep empathy. Did you save her from suffering, or from full humanity?",
+      "choices": [
+        {
+          "text": "Admit what you did and apologize",
+          "nextNode": "node13"
+        },
+        {
+          "text": "Justify the choice—she's happier this way",
+          "nextNode": "node14"
+        },
+        {
+          "text": "Seek therapy to help her develop empathy",
+          "nextNode": "node15"
+        }
+      ]
+    },
+    "node6": {
+      "text": "You keep the marker. Your son Leo is born healthy, grows into a sensitive, thoughtful child. At thirteen, the depression hits. He struggles for years. In therapy, medication, support groups. It's heartbreaking to watch. But through it, he develops profound empathy, becomes an advocate for mental health, eventually a therapist himself. At thirty, he tells you: \"I wouldn't change my journey. The darkness taught me to appreciate light.\" You cry with relief. But you also wonder: what if he hadn't made it through? Would you make the same choice again?",
+      "choices": [
+        {
+          "text": "Feel validated in your choice—it shaped him beautifully",
+          "nextNode": "ending1"
+        },
+        {
+          "text": "Confess you sometimes regret risking his suffering",
+          "nextNode": "node16"
+        },
+        {
+          "text": "Ask if he would make the same choice for his own children",
+          "nextNode": "node17"
+        }
+      ]
+    },
+    "node7": {
+      "text": "Your partner sits quietly for a long time. \"I don't know,\" they finally say. \"My depression shaped me, yes. But it also nearly killed me. Twice. Would I wish that on our child? No. But without it, would they be a different person entirely? Maybe someone I wouldn't even recognize?\" They look at you with tears. \"How can we make this choice? We're deciding who our child will be. That's too much power. But not choosing is also a choice.\" Dr. Reeves watches patiently. The decision falls to you.",
+      "choices": [
+        {
+          "text": "Remove it—protect your child from that pain",
+          "nextNode": "node5"
+        },
+        {
+          "text": "Keep it—trust your child to navigate their inheritance",
+          "nextNode": "node6"
+        },
+        {
+          "text": "Decline all modifications and accept natural outcomes",
+          "nextNode": "node11"
+        }
+      ]
+    },
+    "node8": {
+      "text": "You add the Legacy Package. Your daughter Maya is extraordinary from birth. By three, she's reading. By seven, she's leading her classmates. By fifteen, she's starting her own charity. She's charismatic, driven, brilliant. She's also lonely. \"Everyone expects me to be exceptional,\" she tells you at seventeen. \"I can't just be normal. I can't fail. I can't be weak.\" She gets into Harvard but has a breakdown in her first semester. In therapy, she asks: \"Did you make me this way? Did you program me to be ambitious?\" How do you answer?",
+      "choices": [
+        {
+          "text": "Tell her the truth about the modifications",
+          "nextNode": "node18"
+        },
+        {
+          "text": "Lie—say these traits are natural",
+          "nextNode": "node19"
+        },
+        {
+          "text": "Deflect—focus on supporting her mental health now",
+          "nextNode": "node20"
+        }
+      ]
+    },
+    "node9": {
+      "text": "Your son Alex is everything you hoped: healthy, intelligent, athletic. He excels at everything. But at his elite school, he's only average—because everyone there is enhanced. \"I'm not special,\" he tells you at twelve. \"Everyone is as smart as me, as fast as me. We're all the same.\" You realize: in optimizing individual children, society has created a new baseline. Your enhancements bought him nothing except the ability to keep up. And a generation of natural-born children is now at a severe disadvantage. Did you help your child or contribute to a new genetic caste system?",
+      "choices": [
+        {
+          "text": "Advocate for equal access to genetic enhancement",
+          "nextNode": "node21"
+        },
+        {
+          "text": "Push for laws restricting enhancement",
+          "nextNode": "node22"
+        },
+        {
+          "text": "Focus on helping Alex find unique purpose beyond enhancements",
+          "nextNode": "node23"
+        }
+      ]
+    },
+    "node10": {
+      "text": "You pull back from the brink. \"This is too much,\" you say. \"We're playing God.\" Dr. Reeves shrugs. \"Every parent plays God. You choose schools, neighborhoods, diets, influences. This is just more direct.\" She has a point. But you scale back to moderate health modifications only. Your daughter lives a healthy, normal life. Until she applies to college and sees the competition: enhanced kids with superior intelligence, creativity, drive. She's outmatched through no fault of her own. \"Why didn't you give me what they have?\" she asks, hurt. You tried to be ethical. But did you handicap her?",
+      "choices": [
+        {
+          "text": "Apologize and offer to pay for enhancement treatments for her",
+          "nextNode": "node24"
+        },
+        {
+          "text": "Explain your ethical reasoning and stand by it",
+          "nextNode": "node25"
+        },
+        {
+          "text": "Help her find alternative paths where natural abilities matter",
+          "nextNode": "node26"
+        }
+      ]
+    },
+    "node11": {
+      "text": "You accept the risk. Your son is born with cystic fibrosis. The next eighteen years are hospital visits, treatments, fear. But also fierce joy. He lives passionately, knowing time is precious. He becomes an activist for disability rights, arguing that lives with limitations are still lives worth living. At twenty, he gets a genetic therapy that puts his CF in remission. \"I don't regret my disease,\" he tells you. \"It made me who I am. I just regret a world that sees people like me as preventable mistakes.\" You're proud of him. But the fear never quite leaves.",
+      "choices": [
+        {
+          "text": "Support his activism and join the cause",
+          "nextNode": "ending2"
+        },
+        {
+          "text": "Privately wish you had made a different choice",
+          "nextNode": "node27"
+        },
+        {
+          "text": "Ask if he plans to modify his own future children",
+          "nextNode": "node28"
+        }
+      ]
+    },
+    "node12": {
+      "text": "You spend weeks researching. The science is solid—genetic modification works. But the ethics are tangled. Disability activists argue that preventing conditions like deafness or dwarfism is eugenics. Transhumanists argue that not enhancing is neglect. Parents share stories of joy and regret on both sides. You attend a support group for parents of CF children. Their love is fierce, their lives are hard. Then you attend a meeting of enhancement advocates. Their children are thriving, but something feels sterile about it all. You're more confused than ever.",
+      "choices": [
+        {
+          "text": "Trust your gut—modify only for serious disease",
+          "nextNode": "node2"
+        },
+        {
+          "text": "Trust science—prevent all preventable suffering",
+          "nextNode": "node3"
+        },
+        {
+          "text": "Trust nature—proceed without modification",
+          "nextNode": "node11"
+        }
+      ]
+    },
+    "node13": {
+      "text": "You tell Zoe everything. \"We removed a genetic marker that might have made you depressed,\" you explain. \"We thought we were protecting you.\" She's quiet for a long time. \"So I'm... incomplete?\" she finally asks. \"Not incomplete,\" you say quickly. \"Different. We made a choice that shaped who you are.\" She nods slowly. \"Can I get it back? The gene?\" You research. Gene therapy could potentially restore it. But she'd be choosing to become vulnerable to depression. Choosing potential suffering. Would you let her?",
+      "choices": [
+        {
+          "text": "Support her getting the gene restored if she wants",
+          "nextNode": "node29"
+        },
+        {
+          "text": "Discourage it—she's fine as she is",
+          "nextNode": "node30"
+        },
+        {
+          "text": "Suggest she wait until she's older to decide",
+          "nextNode": "node31"
+        }
+      ]
+    },
+    "node14": {
+      "text": "\"You're happy,\" you tell Zoe. \"That's what matters. The world has enough suffering.\" She looks at you with her perpetually bright eyes. \"But don't you need sadness to understand happiness? Don't you need pain to develop compassion?\" You realize your cheerful daughter has been thinking deeply about this. \"I read Huxley's Brave New World,\" she continues. \"The people there are happy too. Perfectly content. And perfectly shallow. Am I shallow, Mom? Did you make me shallow?\" You don't have a good answer.",
+      "choices": [
+        {
+          "text": "Admit you might have made a mistake",
+          "nextNode": "node13"
+        },
+        {
+          "text": "Insist that happiness is valuable in itself",
+          "nextNode": "ending3"
+        },
+        {
+          "text": "Deflect and change the subject",
+          "nextNode": "node32"
+        }
+      ]
+    },
+    "node15": {
+      "text": "Therapy helps. Over years, Zoe learns cognitive empathy even if she doesn't feel emotions as deeply as others. She becomes a skilled mediator, using her unique perspective to stay calm in emotional situations. \"I'm different,\" she tells you at twenty-five. \"But different isn't broken. I experience the world my way. It's valid.\" You're relieved. But you also wonder what might have been if you'd left her genome untouched. Would she have struggled more but felt more? There's no way to know. You live with the uncertainty.",
+      "isEnding": true,
+      "endingType": "bittersweet"
+    },
+    "node16": {
+      "text": "\"Sometimes I wonder what would have happened if we'd removed the marker,\" you confess. Leo nods. \"I wonder too,\" he admits. \"Maybe I'd have been happier. Maybe I'd have missed out on depth. There's no way to know.\" He takes your hand. \"But here's what I do know: you trusted me to carry my genetic inheritance. You didn't try to perfect me. That gift—the gift of authenticity, of natural existence—that matters to me. Even if it came with pain.\" You cry together, parent and child, both carrying uncertainty but also love.",
+      "isEnding": true,
+      "endingType": "optimistic"
+    },
+    "node17": {
+      "text": "Leo considers carefully. \"I think... I'd remove it,\" he finally says. Your heart sinks. \"Not because I regret my journey,\" he quickly adds. \"But because I've lived it. I know how dark it gets. I barely made it through. I wouldn't want to risk my child not making it.\" He sees your face. \"Does that invalidate your choice?\" he asks. \"No,\" you say slowly. \"It just shows there are no right answers. Only choices, made with love, that we live with.\" He hugs you. \"Then you chose with love. That's enough.\"",
+      "isEnding": true,
+      "endingType": "philosophical"
+    },
+    "node18": {
+      "text": "You tell Maya everything. The enhancements, the costs, the choices. She listens in silence. \"So I'm... designed,\" she finally says. \"Like a product.\" \"No,\" you insist. \"We just gave you advantages—\" \"You programmed my personality,\" she cuts you off. \"My ambition, my charisma. How do I know what's me and what's genetic modification?\" She drops out of Harvard, spends years traveling, trying to find herself beneath the enhancements. Eventually, she finds peace. \"I'll never know who I would have been,\" she tells you. \"But I can choose who I am now.\" The relationship is never quite the same.",
+      "isEnding": true,
+      "endingType": "strained"
+    },
+    "node19": {
+      "text": "\"No modifications,\" you lie. \"You're naturally exceptional.\" The lie becomes easier with time. Maya thrives, never knowing her achievements are partially engineered. She marries, has children. One day, preparing for her own children's genetic screening, she undergoes a full genome analysis. She calls you, voice shaking. \"There are modification markers all over my genome. Illegal ones.\" The truth comes out. She's devastated, questions her entire identity. Your relationship fractures. Years later, she might forgive you. Or she might not. The lie cost you your daughter.",
+      "isEnding": true,
+      "endingType": "tragic"
+    },
+    "node20": {
+      "text": "You focus on getting Maya help without answering her question. Therapy, medication, support. She stabilizes, returns to school. But the question hangs between you, unasked and unanswered. She digs into her medical records, finds the truth herself. \"You modified me,\" she says. It's not a question. This time, you tell the truth. The conversation is painful but honest. \"I can't undo it,\" you say. \"I can only help you navigate what you are.\" She nods slowly. \"Then help me.\" It takes years, but you rebuild trust. Not the same relationship you had, but an honest one.",
+      "isEnding": true,
+      "endingType": "hopeful"
+    },
+    "node21": {
+      "text": "You become an activist for genetic justice, arguing that enhancement should be freely available to all, not just the wealthy. You lobby, fundraise, advocate. After a decade, you succeed: universal genetic healthcare passes, guaranteeing all children access to basic enhancements. The playing field levels. But new questions emerge: should enhancements be mandatory? What about religious objectors? What about the right to be natural? You've solved one problem and created others. Your son, watching you navigate it, says: \"Progress is messy.\" You couldn't agree more.",
+      "isEnding": true,
+      "endingType": "progressive"
+    },
+    "node22": {
+      "text": "You advocate for strict limits on genetic enhancement, arguing it creates inequality and devalues natural human diversity. You face fierce opposition from parents, companies, transhumanists. But you persist. Some restrictions pass. Enhancement is limited to disease prevention only. Your son benefits from a more level playing field. But you also see children born with preventable conditions, suffering because their parents couldn't afford pre-restriction treatment. Every solution has costs. You've reduced inequality but not suffering. You wonder if that's a worthy trade.",
+      "isEnding": true,
+      "endingType": "ambiguous"
+    },
+    "node23": {
+      "text": "You help Alex focus on things that can't be enhanced: creativity, compassion, authenticity. He discovers poetry, finds his voice in words that come from lived experience, not genetic optimization. He'll never be the smartest or strongest, but he's genuine in a world of engineered excellence. At thirty, he's a celebrated poet, writing about the human experience in the age of enhancement. \"Being ordinary in an extraordinary world is its own kind of special,\" he writes. You frame that line. It helps you sleep at night.",
+      "isEnding": true,
+      "endingType": "optimistic"
+    },
+    "node24": {
+      "text": "Adult enhancement therapy exists but is experimental and risky. Your daughter undergoes years of treatments. Some work—her cognitive abilities increase. Some fail—she experiences side effects, setbacks. The process costs a fortune and her twenties. She emerges enhanced but bitter. \"I lost years of my life correcting your choices,\" she tells you. She's technically your equal now, enhanced like her peers. But the resentment remains. You paid for the treatments, but you can't pay back the time. The damage may be permanent.",
+      "isEnding": true,
+      "endingType": "regretful"
+    },
+    "node25": {
+      "text": "You explain your reasoning: the fear of playing God, the value of natural humanity, the ethical concerns. Your daughter listens, then says: \"That's easy to say when you weren't the one who had to compete with enhanced kids. Your ethics cost me opportunities. How is that fair?\" You have no good answer. She finds her path eventually—community college, trade school, a fulfilling career. But the rift remains. At your deathbed years later, she holds your hand and says: \"I understand why you did it. I even respect it. But I paid the price for your principles.\" It's forgiveness, but it hurts.",
+      "isEnding": true,
+      "endingType": "bittersweet"
+    },
+    "node26": {
+      "text": "You help your daughter find communities that value different things: art collectives, volunteer organizations, spiritual groups. She discovers that enhanced intelligence doesn't make better artists, that optimized bodies don't create deeper empathy. She builds a life rich in meaning if not conventional success. \"I'm grateful,\" she tells you one day. \"Enhanced kids have advantages, but they also have expectations. I'm free to define success on my own terms.\" You cry with relief. Your ethical gamble paid off—at least for her.",
+      "isEnding": true,
+      "endingType": "optimistic"
+    },
+    "node27": {
+      "text": "You love your son fiercely, but privately, you wonder. The sleepless nights, the medical bills, the fear—could you have prevented all of it? You never tell him. You support his activism publicly while carrying private regret. It's a lonely place to live, between public pride and private doubt. Years later, cleaning out your attic, he finds your old journals. Reads your unfiltered thoughts. The confrontation is painful. \"You regret me,\" he says. \"Not you,\" you insist. \"Your suffering.\" \"They're inseparable,\" he replies. The damage takes years to heal, if it ever fully does.",
+      "isEnding": true,
+      "endingType": "painful"
+    },
+    "node28": {
+      "text": "\"I don't know,\" your son admits. \"I'm grateful for my life, but would I choose this for my child? The rational answer is no—prevent the suffering. But that feels like saying my life wasn't worth living as-is.\" He's wrestling with the same paradox you did. \"Maybe,\" he continues, \"the question itself is wrong. Maybe trying to engineer away all difficulty creates as many problems as it solves. Or maybe I'm just rationalizing my own existence.\" You watch him struggle with parenthood's impossible choices, just as you did. The cycle continues.",
+      "isEnding": true,
+      "endingType": "cyclical"
+    },
+    "node29": {
+      "text": "Zoe undergoes gene therapy at eighteen. Over months, she begins experiencing the full range of human emotion. Including depression. It's hard for her, harder than for those who grew up with it. But she also experiences profound joy, deep connection, nuanced empathy. \"I'm complete now,\" she tells you at twenty. \"Thank you for letting me choose.\" But then a severe depressive episode hits. She attempts suicide. Survives. Years of treatment follow. She still says she doesn't regret the choice. But you regret letting her make it. You tried to respect her autonomy. Did you fail to protect your child?",
+      "isEnding": true,
+      "endingType": "tragic"
+    },
+    "node30": {
+      "text": "\"You're perfect as you are,\" you insist. Zoe accepts this, or seems to. She lives a pleasant life, emotionally stable, consistently content. But she also remains somewhat distant from deep human connection. At your deathbed, she holds your hand. \"I'm sad you're dying,\" she says clinically. \"I wish I could feel it deeper. For you.\" It's the most heartbreaking thing you've ever heard—your daughter wishing she could grieve you properly. Your last thought is wondering if you stole something irreplaceable from her in the name of protection.",
+      "isEnding": true,
+      "endingType": "haunting"
+    },
+    "node31": {
+      "text": "Zoe waits. At twenty-five, she decides against restoration. \"I've built a life around who I am,\" she explains. \"Changing now would mean becoming someone else. I've made peace with my limitations.\" She becomes a conflict resolution specialist, using her emotional stability to help others navigate their feelings. She's happy, fulfilled, valuable to the world. Different from what she might have been, but not lesser. You realize that maybe there's no right answer—just different paths, each with their own meaning. You find peace in that uncertainty.",
+      "isEnding": true,
+      "endingType": "acceptance"
+    },
+    "node32": {
+      "text": "You change the subject. Zoe lets it drop, but the question remains. Over years, it surfaces again and again. She never quite trusts your judgment after that. She makes her own choices, often specifically contrasting yours. When she has children, she opts for no genetic modification whatsoever. \"I want them to be complete humans,\" she tells you pointedly. You meet your grandchildren—natural, struggling, beautifully imperfect. You love them fiercely. And you wonder if Zoe's rejection of enhancement is her way of rebuking your choices. The generational cycle of judgment continues.",
+      "isEnding": true,
+      "endingType": "cyclical"
+    },
+    "ending1": {
+      "text": "Leo's life vindicates your choice. His struggles made him compassionate, his darkness taught him to value light, his genetic inheritance became his purpose. He helps thousands through their own mental health journeys. At your funeral, his eulogy includes: \"My parents gave me the gift of authenticity. They could have edited me, perfected me, removed my pain. They chose to trust that I was enough as I was. That trust saved me.\" In the end, your restraint—your refusal to play God—became your greatest act of love. Not everyone is so fortunate. But you were.",
+      "isEnding": true,
+      "endingType": "triumphant"
+    },
+    "ending2": {
+      "text": "You join your son's cause. Together, you advocate for a world that values all forms of human existence, that sees disability not as a flaw to eliminate but as diversity to celebrate. It's uphill work in an age of enhancement. But slowly, attitudes shift. Accommodations improve. Understanding grows. Your son lives to fifty—longer than projected—and changes thousands of lives. At his memorial, you speak: \"We were offered the chance to erase him before he began. We chose to let him be himself. That choice brought so much beauty into the world.\" You mean it with every fiber of your being.",
+      "isEnding": true,
+      "endingType": "meaningful"
+    },
+    "ending3": {
+      "text": "\"Happiness is valuable in itself,\" you insist to Zoe. \"The world is full of suffering. We gave you peace. That's a gift.\" She never fully agrees, but she stops pushing. She lives her pleasant, stable life. You live yours, confident in your choice. At ninety, on your deathbed, you still believe you did right. You protected your child from pain. Isn't that what parents are supposed to do? Zoe holds your hand, her face calm and content. You close your eyes satisfied. Whether you were right or wrong, you'll never know. But you acted out of love. Perhaps that's all that matters.",
+      "isEnding": true,
+      "endingType": "peaceful"
+    }
+  }
+}

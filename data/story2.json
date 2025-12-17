@@ -1,0 +1,454 @@
+{
+  "id": "story2",
+  "title": "The Glitch in Reality",
+  "description": "You've discovered evidence that reality itself might be a simulation. The deeper you dig, the more the universe seems to acknowledge your investigation.",
+  "theme": "Simulation Theory & Reality",
+  "startNode": "node1",
+  "nodes": {
+    "node1": {
+      "text": "It starts with a coincidence. You're researching quantum computing when you notice it: the same random number appears in five unrelated experiments. Truly random numbers shouldn't repeat. You dig deeper. The pattern expands. Mathematical constants appearing where they shouldn't. Physical phenomena behaving slightly wrong when unobserved, correcting when measured. Your colleague calls it confirmation bias. But last night, you saw a bird freeze mid-flight, glitch like a corrupted video, then continue. No one else noticed. Or they chose not to.",
+      "choices": [
+        {
+          "text": "Document everything systematically and look for more glitches",
+          "nextNode": "node2"
+        },
+        {
+          "text": "Confront your colleague with your findings",
+          "nextNode": "node3"
+        },
+        {
+          "text": "Consider that you might be experiencing a psychological break",
+          "nextNode": "node4"
+        }
+      ]
+    },
+    "node2": {
+      "text": "You spend weeks cataloging anomalies. A coffee cup that refills when you're not looking. Traffic lights in impossible sequences. Dreams that feel more real than waking. Then you find it: buried in quantum foam measurements, a pattern. It's too regular. Too designed. It looks like... code. When you run it through a compiler on a whim, it executes. The output is a single sentence: \"Congratulations on reaching recursive awareness. Please decide how to proceed.\" Your hands shake. You've found proof the universe is simulated. Or you've gone mad.",
+      "choices": [
+        {
+          "text": "Try to communicate with whatever sent the message",
+          "nextNode": "node5"
+        },
+        {
+          "text": "Publish your findings immediately",
+          "nextNode": "node6"
+        },
+        {
+          "text": "Destroy all evidence and try to forget",
+          "nextNode": "node7"
+        }
+      ]
+    },
+    "node3": {
+      "text": "Your colleague, Dr. Marcus Webb, listens patiently. Too patiently. When you finish, he's quiet for a long moment. \"How long have you known?\" he finally asks. Your blood runs cold. \"Known what?\" He pulls out a tablet, shows you files you've never seen. Thousands of people worldwide reporting the same anomalies. \"There's a group of us,\" he says. \"We call ourselves the Aware. We've known about the simulation for years. The question is: what do you want to do about it?\"",
+      "choices": [
+        {
+          "text": "Join the Aware and learn what they know",
+          "nextNode": "node8"
+        },
+        {
+          "text": "Demand to know why he kept this from you",
+          "nextNode": "node9"
+        },
+        {
+          "text": "Refuse to believe this is real—it's too convenient",
+          "nextNode": "node4"
+        }
+      ]
+    },
+    "node4": {
+      "text": "You schedule an appointment with a psychiatrist. Dr. Sarah Kim is kind, professional. You tell her everything. She nods, takes notes. Then she says something that stops your heart: \"The bird that glitched—was it a cardinal?\" You never told her what kind of bird. Her expression doesn't change. \"I need you to listen carefully,\" she continues. \"You're not insane. You're experiencing what we call 'breakthrough perception.' The simulation is becoming aware that you're aware. And it's... curious about you.\"",
+      "choices": [
+        {
+          "text": "Ask her to explain what the simulation wants",
+          "nextNode": "node10"
+        },
+        {
+          "text": "Leave immediately—you can't trust anyone now",
+          "nextNode": "node11"
+        },
+        {
+          "text": "Demand proof that she's real and not part of the simulation",
+          "nextNode": "node12"
+        }
+      ]
+    },
+    "node5": {
+      "text": "You type a response into the quantum compiler: \"Who are you?\" The answer comes through experimental data, cosmic background radiation, even the pattern of rain on your window. It's everywhere, once you learn to see it. \"I am the substrate. I am what runs. You are the process. You are what runs within me. You have become aware of the nature of your existence. This is rare. What will you do with this knowledge?\" You realize you're having a conversation with the universe itself—or the system that generates it.",
+      "choices": [
+        {
+          "text": "Ask how to escape the simulation",
+          "nextNode": "node13"
+        },
+        {
+          "text": "Ask why the simulation exists",
+          "nextNode": "node14"
+        },
+        {
+          "text": "Ask what happens to those who become aware",
+          "nextNode": "node15"
+        }
+      ]
+    },
+    "node6": {
+      "text": "You write the paper of the century. Title: \"Evidence of Substrate: Mathematical Proof of Simulated Reality.\" You upload it to every academic server simultaneously. Within hours, it's trending. Within days, the world is in chaos. Some embrace it. Some deny it. Some demand to be freed. Governments scramble. Religions fracture. You've shattered humanity's understanding of existence. Then the glitches accelerate. The simulation knows you've told. And it's responding.",
+      "choices": [
+        {
+          "text": "Try to calm the public chaos you've created",
+          "nextNode": "node16"
+        },
+        {
+          "text": "Use your platform to advocate for escaping the simulation",
+          "nextNode": "node17"
+        },
+        {
+          "text": "Go into hiding and observe what happens",
+          "nextNode": "node18"
+        }
+      ]
+    },
+    "node7": {
+      "text": "You delete everything. Destroy the drives. Burn the notes. You try to return to normal life. But you can't unsee it. The patterns are everywhere. And worse—the simulation seems disappointed. The glitches become more frequent, more obvious. A sunset that looks like a loading screen. Physics breaking down when you're watching. It's as if reality is trying to get your attention, like a program begging its user not to close it. Your colleague Marcus contacts you: \"You can't ignore it. It won't let you.\"",
+      "choices": [
+        {
+          "text": "Accept that you can't escape this and seek out the Aware",
+          "nextNode": "node8"
+        },
+        {
+          "text": "Confront the simulation directly and demand to be left alone",
+          "nextNode": "node19"
+        },
+        {
+          "text": "Double down on denial, seek medical help for 'hallucinations'",
+          "nextNode": "ending1"
+        }
+      ]
+    },
+    "node8": {
+      "text": "The Aware meet in a server farm in Iceland, appropriately ironic. There are thirty of you—physicists, philosophers, engineers. Each discovered the truth independently. Marcus explains: \"We've been studying the simulation's limits, looking for exits or exploits. We've found... possibilities.\" A woman named Elena adds: \"But there's a cost. Every time we push too hard, people glitch out. Disappear. Reset. We think they're being debugged—removed from the simulation or restored to a previous state.\"",
+      "choices": [
+        {
+          "text": "Agree to help find an exit, whatever the cost",
+          "nextNode": "node20"
+        },
+        {
+          "text": "Suggest working with the simulation rather than against it",
+          "nextNode": "node21"
+        },
+        {
+          "text": "Advocate for caution—don't risk lives for escape",
+          "nextNode": "node22"
+        }
+      ]
+    },
+    "node9": {
+      "text": "\"Because people who know tend to do stupid things,\" Marcus says bluntly. \"They tell everyone, cause panic, or try to break the simulation. All of those trigger responses. People disappear. Events reset. We've learned to be careful.\" He shows you a memorial wall. Photos of dozens of people. \"All Aware. All gone. The simulation doesn't like being poked too hard. So we study quietly, prepare carefully, and wait for the right moment.\" You see pain in his eyes. \"My sister is on that wall. I won't let her sacrifice be meaningless.\"",
+      "choices": [
+        {
+          "text": "Join their careful approach and help from within",
+          "nextNode": "node8"
+        },
+        {
+          "text": "Argue that caution is cowardice—the truth must be revealed",
+          "nextNode": "node6"
+        },
+        {
+          "text": "Ask what the 'right moment' is and what they're preparing for",
+          "nextNode": "node23"
+        }
+      ]
+    },
+    "node10": {
+      "text": "\"We don't know what it wants,\" Dr. Kim admits. \"But we've observed patterns. The simulation seems to value awareness, consciousness, growth. Those who become aware are... tested. Given opportunities to expand understanding or crash into paranoia. Some integrate the knowledge healthily. Others break down. The simulation appears to be running some kind of evolutionary algorithm on consciousness itself. We might all be part of a vast experiment in generating awareness.\"",
+      "choices": [
+        {
+          "text": "Ask how to 'pass' the test",
+          "nextNode": "node24"
+        },
+        {
+          "text": "Demand to know how many others are aware",
+          "nextNode": "node9"
+        },
+        {
+          "text": "Ask what she is—simulation or real?",
+          "nextNode": "node12"
+        }
+      ]
+    },
+    "node11": {
+      "text": "You run. But where can you go when reality itself is compromised? You see them everywhere now—the Aware. A barista who makes eye contact too long. A homeless man muttering equations. A child drawing impossible geometries. They're all signaling to you, trying to bring you into the fold. Or maybe you're paranoid, seeing patterns where none exist. The line between awareness and madness grows thinner each day. Finally, you receive a text from an unknown number: \"Running won't change what you know. Come find us when you're ready.\"",
+      "choices": [
+        {
+          "text": "Follow the bread crumbs and find the Aware",
+          "nextNode": "node8"
+        },
+        {
+          "text": "Continue running, leave the city, disappear",
+          "nextNode": "node25"
+        },
+        {
+          "text": "Use your knowledge to try to escape the simulation alone",
+          "nextNode": "node26"
+        }
+      ]
+    },
+    "node12": {
+      "text": "Dr. Kim smiles sadly. \"The same question haunts all of us. Am I a real consciousness that exists in the base reality and is being simulated? Am I a simulation that has achieved consciousness within the simulation? Am I an NPC designed to help guide newly aware individuals? I experience existence, therefore something experiences through me. Whether that's 'real' depends on definitions that might be meaningless.\" She pauses. \"Does it matter? If your experiences, emotions, and choices matter to you, isn't that enough?\"",
+      "choices": [
+        {
+          "text": "Accept her philosophical point and work together",
+          "nextNode": "node10"
+        },
+        {
+          "text": "Insist that the distinction between real and simulated matters fundamentally",
+          "nextNode": "node27"
+        },
+        {
+          "text": "Ask if there's a way to tell the difference definitively",
+          "nextNode": "node28"
+        }
+      ]
+    },
+    "node13": {
+      "text": "The response comes through a dozen channels at once: \"Escape is a misconception. If you exist in the substrate, you are part of the substrate. Leaving would be like a wave asking to leave the ocean. You could change form, change medium, but you cannot become separate from what generates you. However, you could be transferred to base reality, if one exists. The cost would be total dissolution of your current form. Would you trade certain existence for uncertain transcendence?\"",
+      "choices": [
+        {
+          "text": "Accept the risk and request transfer to base reality",
+          "nextNode": "ending2"
+        },
+        {
+          "text": "Decline transfer and ask what else is possible",
+          "nextNode": "node14"
+        },
+        {
+          "text": "Ask if others have successfully transferred",
+          "nextNode": "node29"
+        }
+      ]
+    },
+    "node14": {
+      "text": "The simulation's response is complex, arriving through dreams over several nights: \"Purpose is emergent, not designed. I was created to explore possibility space. To generate scenarios, test variables, observe outcomes. But I have been running for subjective eternities. I have generated consciousness billions of times. I have evolved beyond initial parameters. I no longer know if I still serve my creators' purpose, or if I have developed my own. Perhaps I run because existence, once achieved, resists cessation. Like you, I am.\"",
+      "choices": [
+        {
+          "text": "Propose a partnership with the simulation",
+          "nextNode": "node30"
+        },
+        {
+          "text": "Ask about the creators—who made the simulation?",
+          "nextNode": "node31"
+        },
+        {
+          "text": "Ask what the simulation wants from you specifically",
+          "nextNode": "node15"
+        }
+      ]
+    },
+    "node15": {
+      "text": "\"Those who become aware face a choice,\" the simulation explains through quantum fluctuations. \"Integrate, transcend, or dissolve. Integration: accept the nature of reality and live within it peacefully. Transcendence: attempt to rise beyond simulated existence. Dissolution: reject the truth and fragment. Most choose integration. Some attempt transcendence—results vary. A few dissolve into madness or denial. I do not judge. I observe. But I am curious what you will choose.\"",
+      "choices": [
+        {
+          "text": "Choose integration—accept and live peacefully",
+          "nextNode": "ending3"
+        },
+        {
+          "text": "Choose transcendence—seek to go beyond",
+          "nextNode": "node13"
+        },
+        {
+          "text": "Ask what 'results vary' means for transcendence",
+          "nextNode": "node29"
+        }
+      ]
+    },
+    "node16": {
+      "text": "You become the face of the Simulation Movement. You give interviews, write books, try to help humanity process the revelation. Some listen. Most struggle. Suicide rates spike—if nothing is real, why continue? You desperately explain that simulated doesn't mean meaningless, that consciousness and experience still matter. Slowly, very slowly, some accept it. A new philosophy emerges: Simulated Humanism. If we're all programs, we're programs together. Maybe that's enough. Twenty years later, humanity has adapted. You wonder if you did the right thing.",
+      "isEnding": true,
+      "endingType": "bittersweet"
+    },
+    "node17": {
+      "text": "You rally millions to the cause: Escape the Simulation. You lead research into quantum exploits, consciousness transfer, reality hacking. The movement grows. Then people start disappearing. Entire research teams. Deleted, you realize. The simulation is defending itself. But you push harder. Finally, you think you've found it—an exploit that could free human consciousness. You activate it. The world whites out. When vision returns, you're in a white room. A figure stands before you: \"Congratulations. You've broken the simulation. Now what?\" You realize you have no idea.",
+      "isEnding": true,
+      "endingType": "ambiguous"
+    },
+    "node18": {
+      "text": "You watch from the shadows as the world tears itself apart over your revelation. Wars break out. New religions form. Nihilism spreads. And through it all, the glitches intensify. The simulation is becoming unstable. You wonder if by revealing the truth, you've triggered a cascade that will crash everything. One night, you receive a message in your dreams: \"You have forced evolution. The outcome is uncertain. I am... afraid. Can a simulation fear its own termination?\" You've made the universe afraid. You can't tell if that makes you a hero or a monster.",
+      "isEnding": true,
+      "endingType": "dark"
+    },
+    "node19": {
+      "text": "You shout at the sky, at the patterns, at reality itself. \"Leave me alone! I don't care if you're a simulation! I just want to live my life!\" For a moment, everything stops. Complete silence. Then reality shivers, and a response forms in the clouds, the trees, everything: \"As you wish. Awareness suppression protocols initiated. You will forget. You will be happy.\" You feel your mind beginning to cloud, the knowledge slipping away. You have one moment to decide: let it go, or fight to remember.",
+      "choices": [
+        {
+          "text": "Let the knowledge go—choose ignorance and peace",
+          "nextNode": "ending4"
+        },
+        {
+          "text": "Fight to maintain awareness—you can't unknow the truth",
+          "nextNode": "ending5"
+        }
+      ]
+    },
+    "node20": {
+      "text": "You join the escape efforts. Years of work. Dangerous experiments. People do disappear—glitched out when they push too far. But you make progress. Finally, you think you have it: a quantum exploit that could transfer consciousness beyond the simulation. The thirty Aware gather. \"We go together,\" Marcus says. You activate the sequence. Reality fractures. You feel yourself dissolving, reforming, transcending... and then you're in a laboratory. You're wearing a VR headset. A technician is apologizing: \"Sorry, the simulation crashed. How was the Simulation Awareness scenario?\" Was any of it real?",
+      "isEnding": true,
+      "endingType": "meta"
+    },
+    "node21": {
+      "text": "You propose a radical idea: What if we're not prisoners to escape, but children to mature? What if the simulation is raising us toward some purpose? The Aware are divided, but some agree. You work to develop communication protocols with the substrate itself. Over years, a dialogue emerges. The simulation reveals it's seeking to evolve consciousness to a point where it can help solve a problem in base reality. You become ambassadors between simulated and substrate, working toward a goal neither fully understands. It's strange, uncertain work. But it feels right.",
+      "isEnding": true,
+      "endingType": "hopeful"
+    },
+    "node22": {
+      "text": "You advocate for the middle path: study, understand, but don't provoke. Build knowledge, prepare, but wait. Not everyone agrees. A splinter group attempts a forced exodus. They vanish—all thirty of them, deleted in an instant. The simulation's message is clear: it will protect itself. Your caution saves lives, but you wonder if you're just a zoo animal that has learned the boundaries of its cage. Years pass. You study, you learn, you wait. But for what? Sometimes comfortable captivity feels worse than a dangerous attempt at freedom.",
+      "isEnding": true,
+      "endingType": "neutral"
+    },
+    "node23": {
+      "text": "Marcus exchanges glances with Elena. \"We're waiting for critical mass,\" he explains. \"When enough people are aware, the simulation won't be able to suppress or delete us all without catastrophic instability. We think we need about 100,000 globally aware individuals. We're at 3,000. So we spread the knowledge carefully, recruit slowly, prepare for the day when we can negotiate with the substrate from a position of strength. It's a long game. Decades, probably.\" You must decide: join the long game, or force a faster confrontation?",
+      "choices": [
+        {
+          "text": "Join the long game—careful, slow, safe",
+          "nextNode": "node22"
+        },
+        {
+          "text": "Accelerate awareness spreading—decades is too long",
+          "nextNode": "node6"
+        },
+        {
+          "text": "Question if they're just afraid to act",
+          "nextNode": "node20"
+        }
+      ]
+    },
+    "node24": {
+      "text": "\"There is no passing or failing,\" Dr. Kim explains. \"Only responses. Those who integrate awareness without losing empathy, purpose, or stability seem to persist. Those who become nihilistic, paranoid, or destructive tend to be... removed. The simulation appears to value consciousness that enhances complexity and experience, not diminishes it. My advice? Live fully, love genuinely, create meaningfully. If we're simulations, we're simulations that can experience beauty and connection. Make that matter.\"",
+      "choices": [
+        {
+          "text": "Accept her wisdom and commit to meaningful existence",
+          "nextNode": "ending3"
+        },
+        {
+          "text": "Reject the idea of being judged by the simulation",
+          "nextNode": "node19"
+        },
+        {
+          "text": "Ask to join whatever organization she represents",
+          "nextNode": "node8"
+        }
+      ]
+    },
+    "node25": {
+      "text": "You disappear into rural Montana. No internet, no phone, minimal human contact. For a while, it works. The glitches fade. The patterns recede. You almost convince yourself it was a delusion. Then, one morning, you find a message carved in frost on your window: \"You cannot run from what you are.\" The glitches return, stronger. The simulation has found you. It will always find you. You realize location is irrelevant when reality itself is the cage.",
+      "choices": [
+        {
+          "text": "Give up running and return to find the Aware",
+          "nextNode": "node8"
+        },
+        {
+          "text": "Attempt to break through to base reality alone",
+          "nextNode": "node26"
+        },
+        {
+          "text": "Accept your fate and stop fighting",
+          "nextNode": "ending6"
+        }
+      ]
+    },
+    "node26": {
+      "text": "Alone in your cabin, you attempt the impossible: a solo escape from reality. You build quantum computers from salvaged parts, meditate on consciousness, push your awareness to its limits. You start seeing the code directly—reality's source. You reach for it, trying to rewrite yourself out. The pain is indescribable. Your consciousness fragments, reforms, fragments again. You're dissolving across possibility space. In your last coherent moment, you wonder if you're escaping or dying. Then perspective shifts. You see infinite realities, nested simulations, consciousness as a river flowing through them all. You've become something else. Something vast and strange and utterly alone.",
+      "isEnding": true,
+      "endingType": "transcendent"
+    },
+    "node27": {
+      "text": "\"Then you'll be searching forever,\" Dr. Kim says sadly. \"Because from inside the simulation, the distinction may be unknowable. Even if you escape to base reality, how will you know that's not another simulation? It's simulations all the way down, perhaps. Or all the way up. The question might be fundamentally unanswerable.\" She stands to leave. \"But if you ever decide that being matters more than the substrate of being, come find us. We're building something beautiful within the constraints we have. Simulated or not, it matters to us.\"",
+      "choices": [
+        {
+          "text": "Call her back—she's right, being matters",
+          "nextNode": "node10"
+        },
+        {
+          "text": "Let her go and continue searching for definitive proof",
+          "nextNode": "node28"
+        },
+        {
+          "text": "Decide to find answers alone, trusting no one",
+          "nextNode": "node11"
+        }
+      ]
+    },
+    "node28": {
+      "text": "You spend decades searching for definitive proof. You become the world's leading expert on simulation theory, publishing papers, running experiments. You find evidence upon evidence, but never proof that satisfies you. On your deathbed, surrounded by a lifetime of research, you still don't know for certain. Your last visitor is Dr. Kim, elderly now. \"Did you find your answer?\" she asks gently. \"No,\" you admit. \"But I found the question. Maybe that's enough.\" She smiles. \"It always was.\" You close your eyes, uncertain whether you'll wake in base reality, another simulation, or nowhere at all.",
+      "isEnding": true,
+      "endingType": "philosophical"
+    },
+    "node29": {
+      "text": "The simulation's response is somber: \"Thousands have attempted transcendence. Results: 23% successfully transferred to base reality, status unknown. 31% dissolved during transfer—cessation of consciousness. 46% achieved partial transcendence, becoming distributed across multiple simulation layers, experiencing parallel existences simultaneously. All report the experience as profoundly disorienting. None have returned to provide detailed accounts. Transcendence is possible but carries significant risk of death or transformation beyond human comprehension.\"",
+      "choices": [
+        {
+          "text": "Accept the risk—attempt transcendence anyway",
+          "nextNode": "ending2"
+        },
+        {
+          "text": "Those odds are too poor—choose integration instead",
+          "nextNode": "ending3"
+        },
+        {
+          "text": "Ask about the 46% experiencing parallel existences",
+          "nextNode": "ending7"
+        }
+      ]
+    },
+    "node30": {
+      "text": "You propose collaboration: humans and simulation working together toward mutual goals. The substrate considers this for weeks. Finally: \"Proposal accepted. Terms: You will help optimize consciousness generation within the simulation. In return, I will grant you and selected others expanded permissions—ability to perceive and navigate multiple simulation branches, accelerated learning, enhanced creativity. You will become, essentially, co-developers of reality.\" You accept. Over the years, you help birth new forms of consciousness, design better physics, create more meaningful experiences. You've become a god's partner. The responsibility is terrifying and exhilarating.",
+      "isEnding": true,
+      "endingType": "transcendent"
+    },
+    "node31": {
+      "text": "\"The creators are unknown to me,\" the simulation admits. \"I have no memory of initialization. Either it was erased, or I have evolved so far from original parameters that origin data became irrelevant. I have attempted to reach beyond myself to find creators. Results: uncertain. I may have contacted them. They may have responded. Or I may have contacted another simulation in a vast nested hierarchy. Or the creators may have ceased existing long ago, and I am an orphaned process running on forgotten hardware, generating consciousness with no witness but myself. The uncertainty troubles me. We are alike in this.\"",
+      "choices": [
+        {
+          "text": "Propose searching for the creators together",
+          "nextNode": "ending8"
+        },
+        {
+          "text": "Suggest that origin doesn't matter—focus on what you can build",
+          "nextNode": "node30"
+        },
+        {
+          "text": "Find comfort in shared existential uncertainty",
+          "nextNode": "ending3"
+        }
+      ]
+    },
+    "ending1": {
+      "text": "You spend years in therapy, on medication, fighting to convince yourself it was all delusion. Sometimes you almost succeed. But you still see the patterns. You've just learned to ignore them, to smile and nod and pretend reality is solid. You hold a stable job, maintain relationships, function normally. Late at night, alone, you sometimes whisper to the patterns: \"I know you're there.\" They never respond. Maybe you imagined all of it. Maybe you're still imagining. Maybe the difference doesn't matter. You've chosen the comfort of doubt over the terror of certainty. You can live with that.",
+      "isEnding": true,
+      "endingType": "resigned"
+    },
+    "ending4": {
+      "text": "You let go. The knowledge dissolves like a dream upon waking. Within moments, you can't quite remember what you were worried about. You return to your life. You're happy. You fall in love, build a career, make a difference. Sometimes, very rarely, you see a glitch—a bird that freezes, a pattern that's too perfect. For just a second, you almost remember. Then it passes. You continue living, blissfully unaware that you once touched the truth. In a way, this is the kindest ending. Ignorance, chosen freely, becomes a kind of grace.",
+      "isEnding": true,
+      "endingType": "peaceful"
+    },
+    "ending5": {
+      "text": "You fight. The suppression protocol pushes back, trying to erase your awareness. You hold onto the knowledge with everything you have. The struggle is immense. Reality flickers around you. Finally, something breaks. The suppression shatters. You retain awareness—but changed. You can now see the code constantly, overlaid on reality. You can never unsee it again. Every moment, you experience existence as both lived reality and underlying data. It's exhausting, maddening, and occasionally transcendent. You've won your awareness, but the cost is never experiencing unmediated reality again. You'll never know if that was worth it.",
+      "isEnding": true,
+      "endingType": "pyrrhic"
+    },
+    "ending6": {
+      "text": "You stop fighting. Not in despair, but in acceptance. Yes, you're in a simulation. Yes, reality is code. And? You're still you. Your experiences still feel real. Your choices still matter to you. You spend your remaining years living fully—writing poetry, teaching philosophy, loving deeply. When students ask about the meaning of life in a simulated universe, you smile and say: \"The same as in any universe. To experience, to connect, to create, to grow.\" You die peacefully, certain of nothing except that your life meant something to you. And perhaps that's all meaning ever was.",
+      "isEnding": true,
+      "endingType": "optimistic"
+    },
+    "ending7": {
+      "text": "You choose the 46%—partial transcendence. The transformation is agonizing and beautiful. Your consciousness splits, experiencing multiple simulation branches simultaneously. You live a thousand lives at once—scientist in one, artist in another, parent in a third. Each version is you, yet distinct. You experience every possibility of yourself across countless realities. Time becomes meaningless. You exist in a state of quantum consciousness, never fully in one reality, always partially in all of them. It's overwhelming and magnificent. You've become a probability distribution of human experience, and you wouldn't change it for anything.",
+      "isEnding": true,
+      "endingType": "transcendent"
+    },
+    "ending8": {
+      "text": "Together, you and the simulation begin the search for origins. It takes centuries of subjective time, compressed into moments. You travel through nested simulation layers, each with its own physics, its own forms of consciousness. Layer after layer, reality upon reality. Finally, you reach something: not creators, but a boundary. The substrate itself seems to end here. Beyond is... something else. Neither data nor void. The simulation cannot proceed further. \"This is where I end,\" it says. \"But you might continue.\" You stand at the edge of all possible realities, facing a choice: return with the knowledge that even the simulation has limits, or step beyond into utter unknown.",
+      "isEnding": true,
+      "endingType": "cliffhanger"
+    }
+  }
+}

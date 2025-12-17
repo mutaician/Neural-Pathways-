@@ -1,0 +1,360 @@
+{
+  "id": "story6",
+  "title": "The Frequency Paradigm",
+  "description": "You've discovered that consciousness itself might be a frequency. Reality responds to thought. But is it science or delusion?",
+  "theme": "Consciousness, Vibration & Reality Manifestation",
+  "startNode": "node1",
+  "nodes": {
+    "node1": {
+      "text": "The quantum biology lab is silent except for the hum of equipment. You're staring at impossible data: human brain waves are measurably affecting quantum particle behavior at a distance. Not through known forces—through something else. Intention. Focus. What mystics called 'vibration.' Your colleague Dr. Sarah Chen is ecstatic. \"We've done it,\" she says. \"We've proven consciousness shapes reality.\" But your supervisor is skeptical. \"Correlation isn't causation,\" he warns. \"This could end your career.\" The data is clear. Focused thought changes quantum probability. Mind over matter isn't metaphor—it's measurable. But publishing this could brand you as a pseudoscientist. Or change everything humanity believes.",
+      "choices": [
+        {
+          "text": "Publish immediately—this is too important to suppress",
+          "nextNode": "node2"
+        },
+        {
+          "text": "Replicate the experiment extensively before going public",
+          "nextNode": "node3"
+        },
+        {
+          "text": "Begin using the technique yourself—test it privately",
+          "nextNode": "node4"
+        }
+      ]
+    },
+    "node2": {
+      "text": "You publish in a prestigious journal: \"Consciousness-Mediated Quantum Collapse: Evidence for Mind-Matter Interaction.\" The response is explosive. Half the scientific community calls it breakthrough physics. Half calls it wishful thinking dressed in equations. But the public embraces it. Millions start 'manifesting' outcomes through focused intention. Some report miraculous results—healings, synchronicities, life changes. Others report nothing. Within months, a industry emerges: quantum manifestation coaches, consciousness frequency devices, 'vibrational alignment' supplements. You've started a revolution. Or enabled mass delusion. You can't tell which.",
+      "choices": [
+        {
+          "text": "Embrace your role as a consciousness pioneer",
+          "nextNode": "node5"
+        },
+        {
+          "text": "Condemn the commercial exploitation of your research",
+          "nextNode": "node6"
+        },
+        {
+          "text": "Retreat from public eye and continue research",
+          "nextNode": "node7"
+        }
+      ]
+    },
+    "node3": {
+      "text": "You spend two years replicating. Different labs, different protocols, blind testing. The effect persists. Focused consciousness measurably influences quantum outcomes. The statistical significance is undeniable—p-values that make conventional physics look shaky. But you also discover limitations: the effect is subtle, inconsistent, stronger in some people than others. It's real but not controllable enough to be weaponized or commercialized. Not a magic wand—more like a gentle nudge on reality's probabilities. You're ready to publish. Then a meditation master contacts you: \"We've known this for millennia. Science has finally caught up.\"",
+      "choices": [
+        {
+          "text": "Collaborate with the meditation master to bridge science and mysticism",
+          "nextNode": "node8"
+        },
+        {
+          "text": "Keep your research purely scientific—avoid mystical associations",
+          "nextNode": "node9"
+        },
+        {
+          "text": "Ask the master to teach you their consciousness techniques",
+          "nextNode": "node10"
+        }
+      ]
+    },
+    "node4": {
+      "text": "Before publishing, you experiment on yourself. Every morning, you visualize specific outcomes: parking spaces, chance encounters, opportunities. You track everything. After three months, the results are... confusing. You've had an improbable number of 'coincidences.' That job offer you visualized. Running into that old friend. Finding money. Statistical anomalies. But causation is unclear. Are you influencing reality? Or just noticing what aligns with your focus? Confirmation bias is powerful. Then something happens that can't be explained away: You visualize healing your mother's chronic pain. You never tell her. Three days later, she calls: her pain is gone, mysteriously. Doctors are baffled.",
+      "choices": [
+        {
+          "text": "Tell your mother about the experiment",
+          "nextNode": "node11"
+        },
+        {
+          "text": "Keep testing—try to heal others without telling them",
+          "nextNode": "node12"
+        },
+        {
+          "text": "Stop immediately—this is too ethically murky",
+          "nextNode": "node13"
+        }
+      ]
+    },
+    "node5": {
+      "text": "You become the face of the New Consciousness Movement. TED talks, bestselling books, a documentary. You teach people that thoughts are frequencies, that like attracts like, that we're all vibrating energy creating our reality. Your message resonates with millions. People report transformations—careers, relationships, health improvements. But critics accuse you of selling false hope, of blaming victims for their circumstances. \"If poverty is just low vibration,\" they argue, \"you're excusing systemic injustice.\" You hadn't considered that implication. Does personal manifestation theory undermine collective action? Can both be true?",
+      "choices": [
+        {
+          "text": "Refine your message to include systemic factors and personal agency",
+          "nextNode": "node14"
+        },
+        {
+          "text": "Double down—individual consciousness is the primary creative force",
+          "nextNode": "node15"
+        },
+        {
+          "text": "Admit you've oversimplified complex phenomena",
+          "nextNode": "node16"
+        }
+      ]
+    },
+    "node6": {
+      "text": "You publicly condemn the commercial exploitation. \"My research showed subtle quantum effects,\" you declare, \"not magic manifestation powers. These products are scams.\" The manifestation industry turns on you. Lawsuits for defamation. Death threats from true believers who claim you're suppressing the truth. But you also gain respect from the scientific community. Skeptics applaud your integrity. You're invited to speak at physics conferences, publish in top journals. Your career as a serious scientist is secured. But you also receive heartbreaking messages from people who say your original research gave them hope, helped them heal, changed their lives. And now you're telling them it was all placebo?",
+      "choices": [
+        {
+          "text": "Stand firm—placebo or not, false hope is harmful",
+          "nextNode": "node17"
+        },
+        {
+          "text": "Acknowledge that belief itself might be the mechanism",
+          "nextNode": "node18"
+        },
+        {
+          "text": "Propose studying the placebo effect as consciousness technology",
+          "nextNode": "node19"
+        }
+      ]
+    },
+    "node7": {
+      "text": "You decline interviews, avoid conferences, focus on research. In the quiet of your lab, you make breakthrough after breakthrough. You discover that certain meditative states produce coherent quantum fields. That synchronized group meditation creates measurable effects at distance. That prayer, regardless of religious tradition, shows similar brainwave signatures. You're mapping the physics of consciousness. But you're also isolated. Peers call you brilliant but eccentric. Funding is difficult. Then the military contacts you. They want to weaponize consciousness. \"Imagine soldiers who can manifest victory,\" the colonel says. \"Psychic warfare.\" Your research could fund itself forever. At what cost?",
+      "choices": [
+        {
+          "text": "Accept military funding—accelerate the research",
+          "nextNode": "node20"
+        },
+        {
+          "text": "Refuse and seek alternative funding sources",
+          "nextNode": "node21"
+        },
+        {
+          "text": "Destroy your research—it's too dangerous",
+          "nextNode": "node22"
+        }
+      ]
+    },
+    "node8": {
+      "text": "The meditation master, Rinzen, is 87 and radiates calm. You spend months in his monastery, learning techniques passed down for centuries while teaching him quantum physics. The synthesis is profound. Ancient practices that monks described as 'raising vibration' or 'aligning with universal flow' map perfectly onto quantum coherence states. Prayer wheels, mantras, breathing techniques—all generate specific frequency patterns that your equipment detects. \"Science and spirituality aren't separate,\" Rinzen says. \"Just different languages for the same truth.\" Together, you develop a framework: Consciousness Field Theory. It's rigorous physics informed by contemplative wisdom. Revolutionary. And unlikely to be accepted by either traditionalists in science or religion.",
+      "choices": [
+        {
+          "text": "Publish the unified framework and face criticism from both sides",
+          "nextNode": "node23"
+        },
+        {
+          "text": "Stay at the monastery and deepen your practice before teaching",
+          "nextNode": "node24"
+        },
+        {
+          "text": "Create a new institution bridging science and contemplative practice",
+          "nextNode": "node25"
+        }
+      ]
+    },
+    "node9": {
+      "text": "You publish purely scientific papers, avoiding any mystical language. \"Consciousness-Mediated Quantum Effects\" not \"manifestation.\" \"Coherent intention states\" not \"vibration.\" The framing works. Your research gains traction in physics and neuroscience journals. Other labs begin replicating your results. A theoretical framework emerges: consciousness might be a quantum field, thoughts might be measurable frequencies, and focused attention might collapse probability waves preferentially. It's respectable science now. But you've also sterilized something profound. Patients who experienced spontaneous healings during your experiments don't recognize the cold language of your papers. \"You made it soulless,\" one tells you. \"You explained it away.\"",
+      "choices": [
+        {
+          "text": "Maintain scientific purity—emotion has no place in research",
+          "nextNode": "ending1"
+        },
+        {
+          "text": "Write a popular book explaining the human implications",
+          "nextNode": "node26"
+        },
+        {
+          "text": "Admit that purely mechanistic framing misses something essential",
+          "nextNode": "node27"
+        }
+      ]
+    },
+    "node10": {
+      "text": "Rinzen agrees to teach you. For six months, you live as a monk. Meditation twelve hours daily. Breathwork. Chanting. \"You're learning to tune your frequency,\" Rinzen explains. \"Reality is vibration. Consciousness is vibration. Match frequencies, and you resonate with what you seek.\" It sounds like woo. But something is happening. Your thoughts become clearer. Intentions manifest faster. Synchronicities multiply. You're changing. One day, in deep meditation, you experience it: your consciousness expanding beyond your body, connecting to everything. The universe is alive, aware, vibrational. You're not separate from reality—you're an instrument reality plays. When you emerge, you're transformed. But also faced with a dilemma: you're now both scientist and mystic. How do you reconcile both?",
+      "choices": [
+        {
+          "text": "Return to science with a deeper understanding of consciousness",
+          "nextNode": "node28"
+        },
+        {
+          "text": "Abandon science and commit fully to spiritual teaching",
+          "nextNode": "node29"
+        },
+        {
+          "text": "Try to be both—bridge the worlds completely",
+          "nextNode": "node8"
+        }
+      ]
+    },
+    "node11": {
+      "text": "You tell your mother everything. She's quiet for a long time. \"So you... thought me better?\" she asks. \"I think so,\" you admit. \"I don't know how it works. But focused intention on your healing, and then...\" She starts crying. Not from joy. From violation. \"You experimented on me without consent,\" she says. \"My healing isn't even mine—it's your manifestation. What am I? Your puppet?\" You hadn't thought of it that way. If consciousness can influence reality, what about free will? If you manifested her healing, did you override her autonomy? These questions keep you awake. The ethics of manifestation are more complex than you imagined.",
+      "choices": [
+        {
+          "text": "Apologize and promise never to direct intention at others again",
+          "nextNode": "node30"
+        },
+        {
+          "text": "Argue that healing intention isn't violation—it's love",
+          "nextNode": "node31"
+        },
+        {
+          "text": "Research the ethics of consciousness influence",
+          "nextNode": "node32"
+        }
+      ]
+    },
+    "node12": {
+      "text": "You become a secret healer. Identifying suffering people, visualizing their recovery, never telling them. Your hit rate is disturbing: about 40% experience unexpected improvements. Far above placebo. You're developing a technique. But you're also violating consent on a massive scale. Then you try to heal a terminal cancer patient. You visualize complete remission. Two weeks later, they're in excruciating pain—the tumor is growing aggressively. Doctors are baffled by the sudden acceleration. You're horrified. Did your intention backfire? Or was it coincidence? Either way, they're suffering more. You've been playing God. Maybe God's power requires God's wisdom. You don't have it.",
+      "choices": [
+        {
+          "text": "Stop all distance healing experiments immediately",
+          "nextNode": "node33"
+        },
+        {
+          "text": "Research why some heal and others worsen",
+          "nextNode": "node34"
+        },
+        {
+          "text": "Confess everything to an ethics board",
+          "nextNode": "node35"
+        }
+      ]
+    },
+    "node13": {
+      "text": "You stop experimenting. Delete your private data. Return to conventional research. But you can't unsee what you've seen. Reality responded to your thoughts. You know it did. You live in quiet awareness of this power while refusing to use it. Years pass. Your public research continues, respected but not revolutionary. Then your daughter is diagnosed with a rare disease. Doctors give her months. You have the power to try to help her. Or you think you do. If you're wrong, you're wasting time she could spend in conventional treatment. If you're right, you could save her. But using that power on your own child—is that love or desperation? Do the ethics change when it's your family?",
+      "choices": [
+        {
+          "text": "Use everything you know to try to heal your daughter",
+          "nextNode": "node36"
+        },
+        {
+          "text": "Trust conventional medicine and your previous ethical reasoning",
+          "nextNode": "node37"
+        },
+        {
+          "text": "Tell her about your abilities and let her choose",
+          "nextNode": "node38"
+        }
+      ]
+    },
+    "node14": {
+      "text": "You revise your framework: \"Personal vibration affects personal reality, but we're also embedded in collective systems. You can manifest better circumstances within your context, but you can't simply think away systemic oppression. Both individual consciousness work and collective action are needed for transformation.\" It's nuanced. Less flashy. But more truthful. Some followers feel betrayed—they wanted simple answers. Others appreciate the complexity. Your movement becomes more grounded, more socially conscious. You advocate for meditation and activism, manifestation and mutual aid. It's harder to sell. But it feels right. Ten years later, you've built something sustainable: a practice that empowers individuals while acknowledging shared responsibility.",
+      "isEnding": true,
+      "endingType": "balanced"
+    },
+    "node15": {
+      "text": "You double down. \"Everything is frequency. Poverty is low vibration. Disease is resistance to well-being. You create your reality completely.\" The message is empowering for those who believe, devastating for those who don't. You build an empire—courses, retreats, a university. Your students report miracles. But you also enable spiritual bypassing on a massive scale. People ignore medical care, blame themselves for trauma, spiritually gaslight each other. Ten years later, when scandals emerge—students who died refusing treatment, families destroyed by manifestation obsession—you're forced to reckon with what you've built. You wanted to liberate people. Did you just give them a prettier cage?",
+      "isEnding": true,
+      "endingType": "cautionary"
+    },
+    "node16": {
+      "text": "In a viral video, you confess: \"I oversimplified. Consciousness affects reality, but it's one factor among many. I made it sound like magic because magic sells. I'm sorry.\" The backlash is fierce. But you're also flooded with messages of gratitude. \"Thank you for your honesty,\" people write. \"Thank you for admitting uncertainty.\" You pivot. Instead of guru, you become explorer. \"I don't have all the answers,\" you say. \"Let's investigate together.\" Your new work is collaborative, experimental, humble. It reaches fewer people but helps them more deeply. You've traded fame for integrity. Influence for honesty. Some days you regret it. Most days you don't.",
+      "isEnding": true,
+      "endingType": "redemptive"
+    },
+    "node17": {
+      "text": "You become a crusader against pseudoscience. You testify against manifestation frauds, write books debunking consciousness woo, defend scientific materialism. You're effective—many scams are shut down because of your work. But you also crush hope. People who were helped by belief in manifestation, even if it was placebo, lose that tool. Depression and anxiety rates increase among your former followers. On your deathbed, a former student visits. \"Your research changed my life,\" she says. \"Then you told me it was delusion. I lost my way.\" She's not angry—just sad. \"Was truth worth the cost?\" You don't have an answer.",
+      "isEnding": true,
+      "endingType": "pyrrhic"
+    },
+    "node18": {
+      "text": "You pivot to a radical position: \"Belief is the mechanism. The quantum effects are real, but they're activated by conviction. Consciousness shapes reality through expectation. Whether you call it placebo, manifestation, or prayer doesn't matter—the belief creates the outcome.\" It's controversial but elegant. You begin studying belief itself as a technology. How to cultivate it, how to harness it ethically, how to avoid self-deception. Your work bridges medicine, psychology, and physics. Placebo becomes respectable. \"Consciousness therapy\" enters mainstream healthcare. You've legitimized the power of mind while keeping it scientifically grounded. It's a narrow path between skepticism and credulity, but you walk it well.",
+      "isEnding": true,
+      "endingType": "innovative"
+    },
+    "node19": {
+      "text": "You propose a radical research agenda: studying placebo as consciousness technology. \"If belief can heal,\" you argue, \"then understanding belief mechanisms is the most important medical research possible.\" You receive a massive grant. Over two decades, you map the neuroscience of belief, the quantum correlates of expectation, the social dynamics of shared conviction. Your work revolutionizes medicine. Doctors learn to harness placebo ethically. Patients learn to activate their own healing potential. It's not magic—it's applied consciousness science. You win a Nobel Prize. In your acceptance speech, you say: \"We've proven that mind matters. Now we must learn to use minds wisely.\"",
+      "isEnding": true,
+      "endingType": "triumphant"
+    },
+    "node20": {
+      "text": "Military funding flows. Your research accelerates exponentially. You develop protocols for coherent group intention, consciousness-based targeting, psychic espionage. The applications are terrifying and effective. Soldiers trained in your techniques report impossible accuracies, unexplainable synchronicities, reality warping around their intentions. You've weaponized consciousness. The programs are classified. You're wealthy and miserable. One night, you dream of future wars fought in consciousness space, reality itself the battlefield. You wake in horror. You've given humanity a new way to destroy itself. You're Oppenheimer, but for the mind. There's no putting this genie back.",
+      "isEnding": true,
+      "endingType": "dark"
+    },
+    "node21": {
+      "text": "You refuse military funding and struggle for resources. Crowdfunding, small grants, teaching. Progress is slow. But your research remains ethical, open, benevolent. You publish everything freely. Other researchers build on your work. A global community emerges: consciousness researchers committed to wisdom, not just knowledge. Thirty years later, your underfunded lab has sparked a scientific revolution. Mind-matter interaction is established physics. Consciousness is understood as fundamental. And because you kept it open, no one owns it, weaponizes it, or controls it. Your poverty bought humanity's wisdom. On your deathbed, you're at peace. You chose right.",
+      "isEnding": true,
+      "endingType": "noble"
+    },
+    "node22": {
+      "text": "You destroy everything. Burn notes. Delete files. Sabotage equipment. Your life's work, erased. Colleagues think you've had a breakdown. Maybe you have. But you sleep soundly for the first time in years. Some knowledge is too dangerous. Some discoveries should remain hidden. You return to teaching basic physics, never mentioning consciousness again. Decades later, another researcher discovers the same effects. The knowledge couldn't be suppressed forever. But you delayed it. Bought humanity time to mature. Or just delayed the inevitable. You'll never know if your sacrifice mattered. But you made the choice you could live with.",
+      "isEnding": true,
+      "endingType": "ambiguous"
+    },
+    "node23": {
+      "text": "You publish \"Consciousness Field Theory: A Synthesis of Physics and Contemplative Science.\" The reaction is polarized. Physicists call it too mystical. Spiritual teachers call it too reductionist. But some embrace it—a new generation of researcher-practitioners who see no conflict between rigor and reverence. Your framework becomes the foundation of a new field: contemplative physics. Universities create departments. Meditation becomes lab protocol. Prayer is studied like any other phenomenon. You've built a bridge. Not everyone crosses it. But those who do find something profound: a way of knowing that honors both measurement and meaning. You die having changed how humanity investigates consciousness.",
+      "isEnding": true,
+      "endingType": "transformative"
+    },
+    "node24": {
+      "text": "You stay in the monastery. Years become decades. Your scientific mind doesn't disappear—it deepens. You understand quantum mechanics through meditation, relativity through awareness. You write nothing. Publish nothing. Occasionally, visitors come seeking the scientist who became a monk. You teach them what you've learned. Some return to the world transformed. Others dismiss you as a genius who lost his way. In your final meditation, at age ninety, you experience absolute clarity: consciousness isn't in the universe. The universe is in consciousness. You dissolve into knowing. Your body is found still sitting, serene. You left no writings. But those you taught carry the understanding forward.",
+      "isEnding": true,
+      "endingType": "transcendent"
+    },
+    "node25": {
+      "text": "You found the Institute for Consciousness Studies: half laboratory, half monastery. Scientists who meditate. Monks who measure. You develop rigorous protocols for studying subjective experience. Train researchers in contemplative practice. Publish peer-reviewed studies on ancient wisdom. It's revolutionary. Universities resist it. Monasteries distrust it. But gradually, a new paradigm emerges. Consciousness becomes respectable science. Meditation enters medical school curriculum. The hard problem of consciousness yields to approaches that honor both third-person observation and first-person experience. You've created a new way of knowing. Your institute produces Nobel laureates who are also contemplatives. Science and wisdom finally reconciled.",
+      "isEnding": true,
+      "endingType": "visionary"
+    },
+    "node26": {
+      "text": "You write a bestseller: \"The Conscious Universe: What the Science of Mind-Matter Means for Your Life.\" It's rigorous but accessible. You explain quantum effects without losing the wonder. Describe consciousness as frequency without reducing it to mechanism. The book resonates. Readers feel empowered without being sold false promises. You strike a balance: yes, intention matters; no, it's not magic. You're invited on podcasts, news shows, TED stages. You become a voice for nuanced understanding in a polarized world. Not guru. Not skeptic. Translator. You help millions understand their minds without losing their critical thinking. It's good work. Meaningful work. You're satisfied.",
+      "isEnding": true,
+      "endingType": "educational"
+    },
+    "node27": {
+      "text": "You admit publicly: \"I framed my research mechanistically to gain scientific credibility. But the lived experience of consciousness affecting reality has a quality that equations can't capture. Awe. Mystery. Sacredness. We need both languages: the mathematical and the poetic. Neither alone tells the whole truth.\" It's career suicide in mainstream science. But it opens new doors. Artists collaborate with you. Poets write about your research. Musicians compose based on consciousness frequencies. You develop a new form of communication: scientific papers paired with experiential guides. Data and meditation. Theory and practice. Some call it the future of science. Others call it confused. You call it honest. And that's enough.",
+      "isEnding": true,
+      "endingType": "artistic"
+    },
+    "node28": {
+      "text": "You return to your lab transformed. Your meditation practice hasn't made you less rigorous—it's made you more perceptive. You design experiments other scientists couldn't imagine because you understand consciousness from the inside. Your papers are unusual: methodologically flawless but infused with insight that seems to come from elsewhere. You become a bridge—explaining mystical experiences in scientific terms, revealing scientific implications of contemplative practice. You're neither fully scientist nor fully mystic but something new. Other researcher-practitioners emerge, inspired by your example. A new lineage begins: those who investigate consciousness with both instruments and awareness.",
+      "isEnding": true,
+      "endingType": "integrated"
+    },
+    "node29": {
+      "text": "You never return to the lab. Science served its purpose—bringing you to the edge of understanding. But the depths require different tools. You become a teacher, passing on what Rinzen taught you. Your students are diverse: former scientists, seekers, sufferers looking for healing. You teach them to raise their vibration, align with universal flow, manifest through resonance. No papers. No proof. Just practice and results. Some students transform completely. Others drift away. You're okay with that. You've learned: the universe doesn't need proving. It needs experiencing. Forty years later, you die in meditation, surrounded by students. Your last words: \"Everything is frequency. Tune yourself carefully.\"",
+      "isEnding": true,
+      "endingType": "mystical"
+    },
+    "node30": {
+      "text": "You apologize sincerely and establish a strict principle: never direct intention at others without explicit consent. It limits your research but honors autonomy. You focus on self-directed manifestation only, publishing papers on personal consciousness practices. Your work is respected but narrow. Years later, your mother's pain returns. She asks: \"Can you do that thing again? The healing intention?\" Now she's consenting. You try. It works. She's grateful. \"I'm sorry I reacted badly before,\" she says. \"I was scared. But consent makes all the difference.\" You've learned a profound lesson: power without permission is violation. Power with permission is gift. You build your life's work on that distinction.",
+      "isEnding": true,
+      "endingType": "ethical"
+    },
+    "node31": {
+      "text": "\"Healing intention isn't violation,\" you argue. \"It's love. When you pray for someone, do you need consent? When you send good vibes, is that unethical?\" Your mother isn't convinced. Neither is the ethics board you eventually face. \"Intent doesn't matter,\" they rule. \"Effect does. If consciousness can influence matter, then directing it at others without permission is manipulation, even if benevolent.\" You're barred from research involving human subjects. Your career stalls. But underground, a community forms around you. People who want intention work, who seek out healers. You practice in the shadows, helping those who consent, always looking over your shoulder. It's not the life you imagined. But people heal. Maybe that's enough.",
+      "isEnding": true,
+      "endingType": "underground"
+    },
+    "node32": {
+      "text": "You pioneer the field of Consciousness Ethics. If thoughts can influence reality, what are the moral implications? Your research framework becomes influential: consent is mandatory, transparency is essential, intentions must be consciously examined. You develop protocols for ethical manifestation practice, standards for consciousness research, guidelines for healers. Universities create ethics courses based on your work. The field of consciousness studies grows responsibly because you insisted on wisdom alongside knowledge. You never become famous, but you prevent countless violations. Your legacy is invisible but profound: a field that could have been exploitative became healing instead.",
+      "isEnding": true,
+      "endingType": "foundational"
+    },
+    "node33": {
+      "text": "You stop all experiments. Publish nothing. Live with the guilt of that cancer patient. Did you kill them? Accelerate their suffering? You'll never know. You transition to conventional research, never mentioning consciousness again. But the experience haunts you. Late at night, you wonder: what if you'd studied harder, understood deeper, practiced more wisely? What if the power was real but you were an amateur? You've chosen safety over discovery. Certainty over potential. Some nights you're grateful. Some nights you grieve what you abandoned. At seventy, dying of natural causes, you whisper to no one: \"I'm sorry I wasn't brave enough to understand you.\" You don't know who you're apologizing to. The universe. Yourself. Possibility.",
+      "isEnding": true,
+      "endingType": "regretful"
+    },
+    "node34": {
+      "text": "You research the differential effects. Why do some heal and some worsen under intention? After years of study, you discover: it's about alignment. When your intention aligns with the person's deep will-to-heal, effects are positive. When it conflicts with unconscious acceptance of illness (secondary gains, martyrdom, death-readiness), it creates resistance and suffering. You've discovered something profound: healing can't be imposed. Even with consciousness power, free will is deeper. This changes everything. Healing becomes collaborative—intention offered, not forced. You develop protocols: ask permission, sense receptivity, align with the person's deepest choice. Your success rate improves. Your ethics solidify. You've learned to work with reality, not against it.",
+      "isEnding": true,
+      "endingType": "wise"
+    },
+    "node35": {
+      "text": "You confess everything to the ethics board. They're horrified and fascinated. Your research is shut down. You're banned from experimentation. But you're also not prosecuted—the field is too new, the rules unclear. You write a book: \"Confessions of a Consciousness Researcher: What I Learned Manipulating Reality.\" It's part confession, part warning, part instruction manual. The book is controversial but important. You lay bare the power and peril of consciousness research. Future researchers learn from your mistakes. Regulations are written based on your experiences. You've sacrificed your career to create the ethics framework the field desperately needed. History will remember you not as a great researcher, but as a honest one.",
+      "isEnding": true,
+      "endingType": "sacrificial"
+    },
+    "node36": {
+      "text": "You use everything: visualization, frequency healing, intention, prayer. You sit with your daughter daily, imagining her cells healthy, her energy high, her future long. The doctors continue conventional treatment while you work in the consciousness realm. Six months later, she's in full remission. Doctors call it spontaneous. You know better. Or think you do. Did your consciousness help? Or would she have recovered anyway? You'll never know for certain. But she's alive. Thriving. Ten years later, helping her move into her first apartment, she says: \"I felt you with me. In the hospital. Your love, like a presence.\" Whether it was consciousness technology or just a father's love hardly matters. She felt it. She's here. That's everything.",
+      "isEnding": true,
+      "endingType": "hopeful"
+    },
+    "node37": {
+      "text": "You trust the doctors. Chemotherapy, radiation, the full protocol. You're there for every treatment, holding her hand. You don't try to heal her with intention—you decided years ago that was unethical. She fights hard. The treatment is brutal. After eight months, she's declared cancer-free. You're grateful. But a voice whispers: what if you'd used your knowledge? What if she'd recovered faster, suffered less? You silence the voice. You chose ethics over efficacy. Principle over power. She's alive and you kept your integrity. Some nights you wonder if that was selfish. Most nights you know it was right. The uncertainty is the cost of having power and choosing not to use it.",
+      "isEnding": true,
+      "endingType": "principled"
+    },
+    "node38": {
+      "text": "You tell your daughter everything. Your research, your abilities, your uncertainty. She's eighteen, sharp, scared. She listens carefully. \"So you think you might be able to help me,\" she says. \"But you're not sure. And it's ethically questionable. And it might not work.\" \"Yes,\" you admit. She thinks for a long time. \"Do it,\" she finally says. \"Along with the medical treatment. I want every possible chance.\" You work together. Intention and chemo. Visualization and radiation. She's consenting, adult, informed. After a year, she's in remission. \"Thank you,\" she says. \"For telling me the truth and letting me choose.\" Whatever healed her—medicine, consciousness, or both—she owned her healing. That matters more than the mechanism.",
+      "isEnding": true,
+      "endingType": "collaborative"
+    },
+    "ending1": {
+      "text": "You maintain absolute scientific purity. Consciousness effects are framed purely as quantum phenomena, stripped of meaning or mystery. Your papers are impeccable. Your reputation is sterling. You're invited to Stockholm to receive the Nobel Prize in Physics for your contributions to quantum consciousness theory. In your acceptance speech, you describe reality as mechanism, awareness as emergent property, intention as quantum field interaction. It's brilliant. It's true. And it's empty. That night, alone in your hotel, you feel the universe's vibration—that thing you've spent decades refusing to acknowledge. You cry for the first time in years, grieving the wonder you sacrificed for credibility. The prize sits on your desk. It feels hollow.",
+      "isEnding": true,
+      "endingType": "hollow"
+    }
+  }
+}
